@@ -1,0 +1,4880 @@
+
+non UEFI or UEFI+CSM boot
+ACPI table not found (0x4746434d)
+System behaves poorly without PCID support.
+overriding mask for controller 2, vector_base 0
+---> Starting slogger2
+---> Starting PCI Services
+---> Starting fsevmgr
+---> Starting devb
+# ---> Mounting file systems
+Path=0 - Intel 82371SB
+ target=0 lun=0     Direct-Access(0) -          QEMU HARDDISK    Rev: 2.5+
+Path=1 - Intel 82371SB
+ target=0 lun=0            CD-ROM(5) - QEMU     QEMU DVD-ROM     Rev: 2.5+
+---> Mounting file systems
+---> Starting Networking
+---> Starting sshd
+Memory fault (core dumped) 
+---> Starting misc
+=== Starting Crash-Proof Patient Monitor (supervisord) ===
+
+To exit QEMU, type <ctrl>a x
+
+[?7hProcess count:25
+Startup complete
+QNX noname 8.0.0 2026/10/30-09:10:05EDT x86pc x86_64
+pidin arg
+     pid Arguments
+       1 procnto-smp-instr -mr -d 0777 -u 0777 
+   16387 slogger2 -U 21:21 
+   28676 pci-server --aspace-enable --config=/proc/boot/pci_server.cfg 
+   49157 devc-ser8250 -e 
+   57351 ksh ksh 
+   61446 fsevmgr 
+   65544 devb-eide cam user=20:20 blk cache=64M,auto=partition,vnode=2000,ncache=2000,commit=low 
+  131081 random -U 22:22 -s /data/var/random/rnd-seed 
+  143370 pipe -U 24:24 
+  155659 devc-pty -U 37:37 
+  159756 dumper -U 30:30 -d /data/var/dumper -M 1000 -D cores 
+  163853 io-sock -m phy -m pci -m usb -d vtnet_pci 
+  225297 dhcpcd: [manager] [ip4] [ip6] -bq -f /system/etc/dhcpcd/dhcpcd.conf -c /system/etc/dhcpcd/dhcpcd-run-hooks 
+  253966 qconn 
+  258063 mqueue 
+  282642 /system/bin/supervisord 
+  282644 io-usb-otg -d hcd-uhci -d hcd-ehci -d hcd-xhci 
+  290837 /system/bin/vitalsd 
+  319513 /system/bin/alarmd 
+  372758 /system/bin/displayd 
+  614402 pidin arg 
+# echo FILM-PIDIN
+FILM-PIDIN
+# kill -9 282642
+# echo FILM-K-supervisord
+FILM-K-supervisord
+# kill -9 290837
+# echo FILM-K-vitalsd
+FILM-K-vitalsd
+# kill -9 319513
+# echo FILM-K-alarmd
+FILM-K-alarmd
+# kill -9 372758
+# echo FILM-K-displayd
+FILM-K-displayd
+# /system/bin/supervisord fg &
+[1] 638978
+# supervisord: up (prio 20, fg/camera mode)
+[t=  20.317] START   vitalsd pid=643088
+[t=  20.635] START   alarmd pid=643090
+[t=  20.946] START   displayd pid=643091
+displayd: foreground mode - frames paint this console
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   65 bpm
+ SpO2  :   98 %
+ Resp  :   11 /min
+ BP    :  112/71 mmHg
+ Sample: #4
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 0
+ Alarms missed (>50ms): 0
+ Alarm latency        : no alarm yet
+ Supervisor (latest events):
+  [t=  20.317] START   vitalsd pid=643088
+  [t=  20.635] START   alarmd pid=643090
+  [t=  20.946] START   displayd pid=643091
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   66 bpm
+ SpO2  :   98 %
+ Resp  :   12 /min
+ BP    :  112/72 mmHg
+ Sample: #6
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 0
+ Alarms missed (>50ms): 0
+ Alarm latency        : no alarm yet
+ Supervisor (latest events):
+  [t=  20.317] START   vitalsd pid=643088
+  [t=  20.635] START   alarmd pid=643090
+  [t=  20.946] START   displayd pid=643091
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   67 bpm
+ SpO2  :   98 %
+ Resp  :   13 /min
+ BP    :  113/73 mmHg
+ Sample: #9
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 0
+ Alarms missed (>50ms): 0
+ Alarm latency        : no alarm yet
+ Supervisor (latest events):
+  [t=  20.317] START   vitalsd pid=643088
+  [t=  20.635] START   alarmd pid=643090
+  [t=  20.946] START   displayd pid=643091
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   71 bpm
+ SpO2  :   98 %
+ Resp  :   13 /min
+ BP    :  114/73 mmHg
+ Sample: #11
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 0
+ Alarms missed (>50ms): 0
+ Alarm latency        : no alarm yet
+ Supervisor (latest events):
+  [t=  20.317] START   vitalsd pid=643088
+  [t=  20.635] START   alarmd pid=643090
+  [t=  20.946] START   displayd pid=643091
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   68 bpm
+ SpO2  :   98 %
+ Resp  :   14 /min
+ BP    :  115/74 mmHg
+ Sample: #14
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 0
+ Alarms missed (>50ms): 0
+ Alarm latency        : no alarm yet
+ Supervisor (latest events):
+  [t=  20.317] START   vitalsd pid=643088
+  [t=  20.635] START   alarmd pid=643090
+  [t=  20.946] START   displayd pid=643091
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   65 bpm
+ SpO2  :   98 %
+ Resp  :   14 /min
+ BP    :  115/74 mmHg
+ Sample: #16
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 0
+ Alarms missed (>50ms): 0
+ Alarm latency        : no alarm yet
+ Supervisor (latest events):
+  [t=  20.317] START   vitalsd pid=643088
+  [t=  20.635] START   alarmd pid=643090
+  [t=  20.946] START   displayd pid=643091
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   64 bpm
+ SpO2  :   98 %
+ Resp  :   15 /min
+ BP    :  116/75 mmHg
+ Sample: #19
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 0
+ Alarms missed (>50ms): 0
+ Alarm latency        : no alarm yet
+ Supervisor (latest events):
+  [t=  20.317] START   vitalsd pid=643088
+  [t=  20.635] START   alarmd pid=643090
+  [t=  20.946] START   displayd pid=643091
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   69 bpm
+ SpO2  :   98 %
+ Resp  :   16 /min
+ BP    :  117/75 mmHg
+ Sample: #21
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 0
+ Alarms missed (>50ms): 0
+ Alarm latency        : no alarm yet
+ Supervisor (latest events):
+  [t=  20.317] START   vitalsd pid=643088
+  [t=  20.635] START   alarmd pid=643090
+  [t=  20.946] START   displayd pid=643091
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   71 bpm
+ SpO2  :   98 %
+ Resp  :   16 /min
+ BP    :  118/76 mmHg
+ Sample: #24
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 0
+ Alarms missed (>50ms): 0
+ Alarm latency        : no alarm yet
+ Supervisor (latest events):
+  [t=  20.317] START   vitalsd pid=643088
+  [t=  20.635] START   alarmd pid=643090
+  [t=  20.946] START   displayd pid=643091
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   65 bpm
+ SpO2  :   98 %
+ Resp  :   17 /min
+ BP    :  119/77 mmHg
+ Sample: #27
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 0
+ Alarms missed (>50ms): 0
+ Alarm latency        : no alarm yet
+ Supervisor (latest events):
+  [t=  20.317] START   vitalsd pid=643088
+  [t=  20.635] START   alarmd pid=643090
+  [t=  20.946] START   displayd pid=643091
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   71 bpm
+ SpO2  :   98 %
+ Resp  :   17 /min
+ BP    :  120/77 mmHg
+ Sample: #29
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 0
+ Alarms missed (>50ms): 0
+ Alarm latency        : no alarm yet
+ Supervisor (latest events):
+  [t=  20.317] START   vitalsd pid=643088
+  [t=  20.635] START   alarmd pid=643090
+  [t=  20.946] START   displayd pid=643091
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   72 bpm
+ SpO2  :   98 %
+ Resp  :   16 /min
+ BP    :  120/78 mmHg
+ Sample: #32
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 0
+ Alarms missed (>50ms): 0
+ Alarm latency        : no alarm yet
+ Supervisor (latest events):
+  [t=  20.317] START   vitalsd pid=643088
+  [t=  20.635] START   alarmd pid=643090
+  [t=  20.946] START   displayd pid=643091
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   66 bpm
+ SpO2  :   98 %
+ Resp  :   15 /min
+ BP    :  121/78 mmHg
+ Sample: #34
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 0
+ Alarms missed (>50ms): 0
+ Alarm latency        : no alarm yet
+ Supervisor (latest events):
+  [t=  20.317] START   vitalsd pid=643088
+  [t=  20.635] START   alarmd pid=643090
+  [t=  20.946] START   displayd pid=643091
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   73 bpm
+ SpO2  :   98 %
+ Resp  :   15 /min
+ BP    :  122/79 mmHg
+ Sample: #37
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 0
+ Alarms missed (>50ms): 0
+ Alarm latency        : no alarm yet
+ Supervisor (latest events):
+  [t=  20.317] START   vitalsd pid=643088
+  [t=  20.635] START   alarmd pid=643090
+  [t=  20.946] START   displayd pid=643091
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   74 bpm
+ SpO2  :   98 %
+ Resp  :   14 /min
+ BP    :  123/79 mmHg
+ Sample: #39
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 0
+ Alarms missed (>50ms): 0
+ Alarm latency        : no alarm yet
+ Supervisor (latest events):
+  [t=  20.317] START   vitalsd pid=643088
+  [t=  20.635] START   alarmd pid=643090
+  [t=  20.946] START   displayd pid=643091
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   68 bpm
+ SpO2  :   98 %
+ Resp  :   13 /min
+ BP    :  124/80 mmHg
+ Sample: #42
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 0
+ Alarms missed (>50ms): 0
+ Alarm latency        : no alarm yet
+ Supervisor (latest events):
+  [t=  20.317] START   vitalsd pid=643088
+  [t=  20.635] START   alarmd pid=643090
+  [t=  20.946] START   displayd pid=643091
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   75 bpm
+ SpO2  :   98 %
+ Resp  :   13 /min
+ BP    :  124/80 mmHg
+ Sample: #44
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 0
+ Alarms missed (>50ms): 0
+ Alarm latency        : no alarm yet
+ Supervisor (latest events):
+  [t=  20.317] START   vitalsd pid=643088
+  [t=  20.635] START   alarmd pid=643090
+  [t=  20.946] START   displayd pid=643091
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   74 bpm
+ SpO2  :   98 %
+ Resp  :   12 /min
+ BP    :  125/81 mmHg
+ Sample: #47
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 0
+ Alarms missed (>50ms): 0
+ Alarm latency        : no alarm yet
+ Supervisor (latest events):
+  [t=  20.317] START   vitalsd pid=643088
+  [t=  20.635] START   alarmd pid=643090
+  [t=  20.946] START   displayd pid=643091
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   69 bpm
+ SpO2  :   98 %
+ Resp  :   12 /min
+ BP    :  124/81 mmHg
+ Sample: #49
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 0
+ Alarms missed (>50ms): 0
+ Alarm latency        : no alarm yet
+ Supervisor (latest events):
+  [t=  20.317] START   vitalsd pid=643088
+  [t=  20.635] START   alarmd pid=643090
+  [t=  20.946] START   displayd pid=643091
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   77 bpm
+ SpO2  :   98 %
+ Resp  :   11 /min
+ BP    :  123/80 mmHg
+ Sample: #52
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 0
+ Alarms missed (>50ms): 0
+ Alarm latency        : no alarm yet
+ Supervisor (latest events):
+  [t=  20.317] START   vitalsd pid=643088
+  [t=  20.635] START   alarmd pid=643090
+  [t=  20.946] START   displayd pid=643091
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   76 bpm
+ SpO2  :   98 %
+ Resp  :   11 /min
+ BP    :  123/79 mmHg
+ Sample: #54
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 0
+ Alarms missed (>50ms): 0
+ Alarm latency        : no alarm yet
+ Supervisor (latest events):
+  [t=  20.317] START   vitalsd pid=643088
+  [t=  20.635] START   alarmd pid=643090
+  [t=  20.946] START   displayd pid=643091
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   71 bpm
+ SpO2  :   98 %
+ Resp  :   12 /min
+ BP    :  122/79 mmHg
+ Sample: #57
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 0
+ Alarms missed (>50ms): 0
+ Alarm latency        : no alarm yet
+ Supervisor (latest events):
+  [t=  20.317] START   vitalsd pid=643088
+  [t=  20.635] START   alarmd pid=643090
+  [t=  20.946] START   displayd pid=643091
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   72 bpm
+ SpO2  :   98 %
+ Resp  :   13 /min
+ BP    :  121/78 mmHg
+ Sample: #60
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 0
+ Alarms missed (>50ms): 0
+ Alarm latency        : no alarm yet
+ Supervisor (latest events):
+  [t=  20.317] START   vitalsd pid=643088
+  [t=  20.635] START   alarmd pid=643090
+  [t=  20.946] START   displayd pid=643091
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   76 bpm
+ SpO2  :   98 %
+ Resp  :   13 /min
+ BP    :  120/78 mmHg
+ Sample: #62
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 0
+ Alarms missed (>50ms): 0
+ Alarm latency        : no alarm yet
+ Supervisor (latest events):
+  [t=  20.317] START   vitalsd pid=643088
+  [t=  20.635] START   alarmd pid=643090
+  [t=  20.946] START   displayd pid=643091
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   76 bpm
+ SpO2  :   98 %
+ Resp  :   14 /min
+ BP    :  119/77 mmHg
+ Sample: #65
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 0
+ Alarms missed (>50ms): 0
+ Alarm latency        : no alarm yet
+ Supervisor (latest events):
+  [t=  20.317] START   vitalsd pid=643088
+  [t=  20.635] START   alarmd pid=643090
+  [t=  20.946] START   displayd pid=643091
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   73 bpm
+ SpO2  :   98 %
+ Resp  :   15 /min
+ BP    :  119/77 mmHg
+ Sample: #67
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 0
+ Alarms missed (>50ms): 0
+ Alarm latency        : no alarm yet
+ Supervisor (latest events):
+  [t=  20.317] START   vitalsd pid=643088
+  [t=  20.635] START   alarmd pid=643090
+  [t=  20.946] START   displayd pid=643091
+================================================
+/sy[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+s HR    :   70 bpm
+ SpO2  :   98 %
+t Resp  :   15 /min
+ BP    :  118/76 mmHg
+e Sample: #70
+------------------------------------------------
+m ALARM : none
+ Alarms raised        : 0
+/ Alarms missed (>50ms): 0
+ Alarm latency        : no alarm yet
+bin/ Supervisor (latest events):
+  [t=  20.317] START   vitalsd pid=643088
+i  [t=  20.635] START   alarmd pid=643090
+  [t=  20.946] START   displayd pid=643091
+n================================================
+ject spike
+inject: spike ON
+# [H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   89 bpm
+ SpO2  :   94 %
+ Resp  :   16 /min
+ BP    :  117/75 mmHg
+ Sample: #72
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 0
+ Alarms missed (>50ms): 0
+ Alarm latency        : no alarm yet
+ Supervisor (latest events):
+  [t=  20.317] START   vitalsd pid=643088
+  [t=  20.635] START   alarmd pid=643090
+  [t=  20.946] START   displayd pid=643091
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  116 bpm
+ SpO2  :   88 %
+ Resp  :   17 /min
+ BP    :  116/75 mmHg
+ Sample: #75
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 101 us (0.101 ms)
+ Worst alarm latency  : 101 us (0.101 ms)
+ Supervisor (latest events):
+  [t=  20.317] START   vitalsd pid=643088
+  [t=  20.635] START   alarmd pid=643090
+  [t=  20.946] START   displayd pid=643091
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  133 bpm
+ SpO2  :   84 %
+ Resp  :   17 /min
+ BP    :  116/74 mmHg
+ Sample: #77
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 166 us (0.166 ms)
+ Worst alarm latency  : 189 us (0.189 ms)
+ Supervisor (latest events):
+  [t=  20.317] START   vitalsd pid=643088
+  [t=  20.635] START   alarmd pid=643090
+  [t=  20.946] START   displayd pid=643091
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  162 bpm
+ SpO2  :   84 %
+ Resp  :   16 /min
+ BP    :  115/74 mmHg
+ Sample: #80
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 121 us (0.121 ms)
+ Worst alarm latency  : 189 us (0.189 ms)
+ Supervisor (latest events):
+  [t=  20.317] START   vitalsd pid=643088
+  [t=  20.635] START   alarmd pid=643090
+  [t=  20.946] START   displayd pid=643091
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  160 bpm
+ SpO2  :   84 %
+ Resp  :   16 /min
+ BP    :  114/73 mmHg
+ Sample: #83
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 159 us (0.159 ms)
+ Worst alarm latency  : 189 us (0.189 ms)
+ Supervisor (latest events):
+  [t=  20.317] START   vitalsd pid=643088
+  [t=  20.635] START   alarmd pid=643090
+  [t=  20.946] START   displayd pid=643091
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  160 bpm
+ SpO2  :   84 %
+ Resp  :   15 /min
+ BP    :  113/73 mmHg
+ Sample: #85
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 130 us (0.130 ms)
+ Worst alarm latency  : 189 us (0.189 ms)
+ Supervisor (latest events):
+  [t=  20.317] START   vitalsd pid=643088
+  [t=  20.635] START   alarmd pid=643090
+  [t=  20.946] START   displayd pid=643091
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  162 bpm
+ SpO2  :   84 %
+ Resp  :   14 /min
+ BP    :  112/72 mmHg
+ Sample: #88
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 106 us (0.106 ms)
+ Worst alarm latency  : 191 us (0.191 ms)
+ Supervisor (latest events):
+  [t=  20.317] START   vitalsd pid=643088
+  [t=  20.635] START   alarmd pid=643090
+  [t=  20.946] START   displayd pid=643091
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  160 bpm
+ SpO2  :   84 %
+ Resp  :   14 /min
+ BP    :  111/71 mmHg
+ Sample: #90
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 149 us (0.149 ms)
+ Worst alarm latency  : 191 us (0.191 ms)
+ Supervisor (latest events):
+  [t=  20.317] START   vitalsd pid=643088
+  [t=  20.635] START   alarmd pid=643090
+  [t=  20.946] START   displayd pid=643091
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  161 bpm
+ SpO2  :   84 %
+ Resp  :   13 /min
+ BP    :  111/71 mmHg
+ Sample: #93
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 88 us (0.088 ms)
+ Worst alarm latency  : 191 us (0.191 ms)
+ Supervisor (latest events):
+  [t=  20.317] START   vitalsd pid=643088
+  [t=  20.635] START   alarmd pid=643090
+  [t=  20.946] START   displayd pid=643091
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  162 bpm
+ SpO2  :   84 %
+ Resp  :   13 /min
+ BP    :  112/72 mmHg
+ Sample: #95
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 122 us (0.122 ms)
+ Worst alarm latency  : 191 us (0.191 ms)
+ Supervisor (latest events):
+  [t=  20.317] START   vitalsd pid=643088
+  [t=  20.635] START   alarmd pid=643090
+  [t=  20.946] START   displayd pid=643091
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  160 bpm
+ SpO2  :   84 %
+ Resp  :   12 /min
+ BP    :  113/72 mmHg
+ Sample: #98
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 90 us (0.090 ms)
+ Worst alarm latency  : 191 us (0.191 ms)
+ Supervisor (latest events):
+  [t=  20.317] START   vitalsd pid=643088
+  [t=  20.635] START   alarmd pid=643090
+  [t=  20.946] START   displayd pid=643091
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  161 bpm
+ SpO2  :   84 %
+ Resp  :   11 /min
+ BP    :  114/73 mmHg
+ Sample: #100
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 128 us (0.128 ms)
+ Worst alarm latency  : 191 us (0.191 ms)
+ Supervisor (latest events):
+  [t=  20.317] START   vitalsd pid=643088
+  [t=  20.635] START   alarmd pid=643090
+  [t=  20.946] START   displayd pid=643091
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  161 bpm
+ SpO2  :   84 %
+ Resp  :   11 /min
+ BP    :  115/73 mmHg
+ Sample: #103
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 115 us (0.115 ms)
+ Worst alarm latency  : 191 us (0.191 ms)
+ Supervisor (latest events):
+  [t=  20.317] START   vitalsd pid=643088
+  [t=  20.635] START   alarmd pid=643090
+  [t=  20.946] START   displayd pid=643091
+================================================
+/system/bin/inject clear
+inject: spike OFF
+# [H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  153 bpm
+ SpO2  :   85 %
+ Resp  :   12 /min
+ BP    :  115/74 mmHg
+ Sample: #106
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 96 us (0.096 ms)
+ Worst alarm latency  : 191 us (0.191 ms)
+ Supervisor (latest events):
+  [t=  20.317] START   vitalsd pid=643088
+  [t=  20.635] START   alarmd pid=643090
+  [t=  20.946] START   displayd pid=643091
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  141 bpm
+ SpO2  :   87 %
+ Resp  :   12 /min
+ BP    :  116/75 mmHg
+ Sample: #108
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 116 us (0.116 ms)
+ Worst alarm latency  : 191 us (0.191 ms)
+ Supervisor (latest events):
+  [t=  20.317] START   vitalsd pid=643088
+  [t=  20.635] START   alarmd pid=643090
+  [t=  20.946] START   displayd pid=643091
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  118 bpm
+ SpO2  :   90 %
+ Resp  :   13 /min
+ BP    :  117/75 mmHg
+ Sample: #111
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 89 us (0.089 ms)
+ Worst alarm latency  : 191 us (0.191 ms)
+ Supervisor (latest events):
+  [t=  20.317] START   vitalsd pid=643088
+  [t=  20.635] START   alarmd pid=643090
+  [t=  20.946] START   displayd pid=643091
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  104 bpm
+ SpO2  :   92 %
+ Resp  :   14 /min
+ BP    :  118/76 mmHg
+ Sample: #113
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 89 us (0.089 ms)
+ Worst alarm latency  : 191 us (0.191 ms)
+ Supervisor (latest events):
+  [t=  20.317] START   vitalsd pid=643088
+  [t=  20.635] START   alarmd pid=643090
+  [t=  20.946] START   displayd pid=643091
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   85 bpm
+ SpO2  :   95 %
+ Resp  :   14 /min
+ BP    :  119/76 mmHg
+ Sample: #116
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 89 us (0.089 ms)
+ Worst alarm latency  : 191 us (0.191 ms)
+ Supervisor (latest events):
+  [t=  20.317] START   vitalsd pid=643088
+  [t=  20.635] START   alarmd pid=643090
+  [t=  20.946] START   displayd pid=643091
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   69 bpm
+ SpO2  :   97 %
+ Resp  :   15 /min
+ BP    :  119/77 mmHg
+ Sample: #118
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 89 us (0.089 ms)
+ Worst alarm latency  : 191 us (0.191 ms)
+ Supervisor (latest events):
+  [t=  20.317] START   vitalsd pid=643088
+  [t=  20.635] START   alarmd pid=643090
+  [t=  20.946] START   displayd pid=643091
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   66 bpm
+ SpO2  :   98 %
+ Resp  :   16 /min
+ BP    :  120/77 mmHg
+ Sample: #121
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 89 us (0.089 ms)
+ Worst alarm latency  : 191 us (0.191 ms)
+ Supervisor (latest events):
+  [t=  20.317] START   vitalsd pid=643088
+  [t=  20.635] START   alarmd pid=643090
+  [t=  20.946] START   displayd pid=643091
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   67 bpm
+ SpO2  :   98 %
+ Resp  :   16 /min
+ BP    :  121/78 mmHg
+ Sample: #123
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 89 us (0.089 ms)
+ Worst alarm latency  : 191 us (0.191 ms)
+ Supervisor (latest events):
+  [t=  20.317] START   vitalsd pid=643088
+  [t=  20.635] START   alarmd pid=643090
+  [t=  20.946] START   displayd pid=643091
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   68 bpm
+ SpO2  :   98 %
+ Resp  :   17 /min
+ BP    :  122/79 mmHg
+ Sample: #126
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 89 us (0.089 ms)
+ Worst alarm latency  : 191 us (0.191 ms)
+ Supervisor (latest events):
+  [t=  20.317] START   vitalsd pid=643088
+  [t=  20.635] START   alarmd pid=643090
+  [t=  20.946] START   displayd pid=643091
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   65 bpm
+ SpO2  :   98 %
+ Resp  :   17 /min
+ BP    :  122/79 mmHg
+ Sample: #128
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 89 us (0.089 ms)
+ Worst alarm latency  : 191 us (0.191 ms)
+ Supervisor (latest events):
+  [t=  20.317] START   vitalsd pid=643088
+  [t=  20.635] START   alarmd pid=643090
+  [t=  20.946] START   displayd pid=643091
+================================================
+pidin arg | grep displayd
+  643091 /system/bin/displayd -f 
+  659478 grep displayd 
+# echo FILM-DPID
+FILM-DPID
+# kill -9 643091
+# /system/bin/inject spike
+inject: spike ON
+# [t=  46.801] FAULT   displayd died (signal 9)
+[t=  47.012] RESTART displayd pid=688147
+displayd: foreground mode - frames paint this console
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   87 bpm
+ SpO2  :   92 %
+ Resp  :   16 /min
+ BP    :  124/80 mmHg
+ Sample: #133
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 89 us (0.089 ms)
+ Worst alarm latency  : 191 us (0.191 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  116 bpm
+ SpO2  :   86 %
+ Resp  :   15 /min
+ BP    :  125/81 mmHg
+ Sample: #136
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 2
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 130 us (0.130 ms)
+ Worst alarm latency  : 191 us (0.191 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  133 bpm
+ SpO2  :   84 %
+ Resp  :   14 /min
+ BP    :  125/81 mmHg
+ Sample: #138
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 2
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 150 us (0.150 ms)
+ Worst alarm latency  : 191 us (0.191 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  159 bpm
+ SpO2  :   84 %
+ Resp  :   14 /min
+ BP    :  124/80 mmHg
+ Sample: #141
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 2
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 151 us (0.151 ms)
+ Worst alarm latency  : 191 us (0.191 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  161 bpm
+ SpO2  :   84 %
+ Resp  :   13 /min
+ BP    :  123/80 mmHg
+ Sample: #143
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 2
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 160 us (0.160 ms)
+ Worst alarm latency  : 191 us (0.191 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  159 bpm
+ SpO2  :   84 %
+ Resp  :   12 /min
+ BP    :  122/79 mmHg
+ Sample: #146
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 2
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 161 us (0.161 ms)
+ Worst alarm latency  : 191 us (0.191 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  160 bpm
+ SpO2  :   84 %
+ Resp  :   12 /min
+ BP    :  121/78 mmHg
+ Sample: #149
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 2
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 132 us (0.132 ms)
+ Worst alarm latency  : 191 us (0.191 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  161 bpm
+ SpO2  :   84 %
+ Resp  :   11 /min
+ BP    :  121/78 mmHg
+ Sample: #151
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 2
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 138 us (0.138 ms)
+ Worst alarm latency  : 191 us (0.191 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  159 bpm
+ SpO2  :   84 %
+ Resp  :   11 /min
+ BP    :  120/77 mmHg
+ Sample: #154
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 2
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 137 us (0.137 ms)
+ Worst alarm latency  : 191 us (0.191 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  160 bpm
+ SpO2  :   84 %
+ Resp  :   12 /min
+ BP    :  119/77 mmHg
+ Sample: #156
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 2
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 127 us (0.127 ms)
+ Worst alarm latency  : 191 us (0.191 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  160 bpm
+ SpO2  :   84 %
+ Resp  :   13 /min
+ BP    :  118/76 mmHg
+ Sample: #159
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 2
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 148 us (0.148 ms)
+ Worst alarm latency  : 191 us (0.191 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  159 bpm
+ SpO2  :   84 %
+ Resp  :   13 /min
+ BP    :  117/76 mmHg
+ Sample: #161
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 2
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 124 us (0.124 ms)
+ Worst alarm latency  : 191 us (0.191 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  161 bpm
+ SpO2  :   84 %
+ Resp  :   14 /min
+ BP    :  116/75 mmHg
+ Sample: #164
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 2
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 135 us (0.135 ms)
+ Worst alarm latency  : 191 us (0.191 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  160 bpm
+ SpO2  :   84 %
+ Resp  :   14 /min
+ BP    :  116/75 mmHg
+ Sample: #166
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 2
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 121 us (0.121 ms)
+ Worst alarm latency  : 191 us (0.191 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  159 bpm
+ SpO2  :   84 %
+ Resp  :   15 /min
+ BP    :  115/74 mmHg
+ Sample: #169
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 2
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 130 us (0.130 ms)
+ Worst alarm latency  : 191 us (0.191 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+/system/bin/inject clear
+inject: spike OFF
+# [H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  154 bpm
+ SpO2  :   85 %
+ Resp  :   16 /min
+ BP    :  114/73 mmHg
+ Sample: #171
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 2
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 101 us (0.101 ms)
+ Worst alarm latency  : 191 us (0.191 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  131 bpm
+ SpO2  :   88 %
+ Resp  :   16 /min
+ BP    :  113/73 mmHg
+ Sample: #174
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 2
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 150 us (0.150 ms)
+ Worst alarm latency  : 191 us (0.191 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  117 bpm
+ SpO2  :   90 %
+ Resp  :   17 /min
+ BP    :  113/72 mmHg
+ Sample: #176
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 2
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 157 us (0.157 ms)
+ Worst alarm latency  : 191 us (0.191 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   98 bpm
+ SpO2  :   93 %
+ Resp  :   17 /min
+ BP    :  112/72 mmHg
+ Sample: #179
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 2
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 157 us (0.157 ms)
+ Worst alarm latency  : 191 us (0.191 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   75 bpm
+ SpO2  :   96 %
+ Resp  :   16 /min
+ BP    :  111/71 mmHg
+ Sample: #182
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 2
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 157 us (0.157 ms)
+ Worst alarm latency  : 191 us (0.191 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   72 bpm
+ SpO2  :   98 %
+ Resp  :   15 /min
+ BP    :  112/71 mmHg
+ Sample: #184
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 2
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 157 us (0.157 ms)
+ Worst alarm latency  : 191 us (0.191 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   71 bpm
+ SpO2  :   98 %
+ Resp  :   15 /min
+ BP    :  113/72 mmHg
+ Sample: #187
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 2
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 157 us (0.157 ms)
+ Worst alarm latency  : 191 us (0.191 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   76 bpm
+ SpO2  :   98 %
+ Resp  :   14 /min
+ BP    :  113/73 mmHg
+ Sample: #189
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 2
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 157 us (0.157 ms)
+ Worst alarm latency  : 191 us (0.191 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+/system/bin/inject reset
+inject: stats reset
+stats: raised=0 missed=0 active=0 last_us=0 worst_us=0
+# echo FILM-ARST
+FILM-ARST
+# /system/bin/inject spike
+inject: spike ON
+# echo FILM-A1-SPK
+FILM-A1-SPK
+# [H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   96 bpm
+ SpO2  :   94 %
+ Resp  :   13 /min
+ BP    :  114/73 mmHg
+ Sample: #192
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 0
+ Alarms missed (>50ms): 0
+ Alarm latency        : no alarm yet
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  113 bpm
+ SpO2  :   90 %
+ Resp  :   13 /min
+ BP    :  115/74 mmHg
+ Sample: #194
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 0
+ Alarms missed (>50ms): 0
+ Alarm latency        : no alarm yet
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  139 bpm
+ SpO2  :   84 %
+ Resp  :   12 /min
+ BP    :  116/74 mmHg
+ Sample: #197
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 101 us (0.101 ms)
+ Worst alarm latency  : 128 us (0.128 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  159 bpm
+ SpO2  :   84 %
+ Resp  :   12 /min
+ BP    :  116/75 mmHg
+ Sample: #199
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 133 us (0.133 ms)
+ Worst alarm latency  : 162 us (0.162 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  157 bpm
+ SpO2  :   84 %
+ Resp  :   11 /min
+ BP    :  117/75 mmHg
+ Sample: #202
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 146 us (0.146 ms)
+ Worst alarm latency  : 162 us (0.162 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  157 bpm
+ SpO2  :   84 %
+ Resp  :   11 /min
+ BP    :  118/76 mmHg
+ Sample: #204
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 121 us (0.121 ms)
+ Worst alarm latency  : 162 us (0.162 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  159 bpm
+ SpO2  :   84 %
+ Resp  :   12 /min
+ BP    :  119/77 mmHg
+ Sample: #207
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 122 us (0.122 ms)
+ Worst alarm latency  : 162 us (0.162 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  157 bpm
+ SpO2  :   84 %
+ Resp  :   13 /min
+ BP    :  120/77 mmHg
+ Sample: #209
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 125 us (0.125 ms)
+ Worst alarm latency  : 162 us (0.162 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+/system/bin/inject stats
+stats: raised=1 missed=0 active=1 last_us=123 worst_us=162
+# echo FILM-A1-ST
+FILM-A1-ST
+# [H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  158 bpm
+ SpO2  :   84 %
+ Resp  :   13 /min
+ BP    :  120/78 mmHg
+ Sample: #212
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 123 us (0.123 ms)
+ Worst alarm latency  : 162 us (0.162 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+/system/bin/inject clear
+inject: spike OFF
+# echo FILM-A1-CLR
+FILM-A1-CLR
+# [H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  144 bpm
+ SpO2  :   86 %
+ Resp  :   14 /min
+ BP    :  121/78 mmHg
+ Sample: #215
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 129 us (0.129 ms)
+ Worst alarm latency  : 162 us (0.162 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  129 bpm
+ SpO2  :   88 %
+ Resp  :   15 /min
+ BP    :  122/79 mmHg
+ Sample: #217
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 172 us (0.172 ms)
+ Worst alarm latency  : 172 us (0.172 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  110 bpm
+ SpO2  :   91 %
+ Resp  :   15 /min
+ BP    :  123/79 mmHg
+ Sample: #220
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 172 us (0.172 ms)
+ Worst alarm latency  : 172 us (0.172 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   95 bpm
+ SpO2  :   93 %
+ Resp  :   16 /min
+ BP    :  124/80 mmHg
+ Sample: #222
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 172 us (0.172 ms)
+ Worst alarm latency  : 172 us (0.172 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   73 bpm
+ SpO2  :   96 %
+ Resp  :   17 /min
+ BP    :  125/81 mmHg
+ Sample: #225
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 172 us (0.172 ms)
+ Worst alarm latency  : 172 us (0.172 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   71 bpm
+ SpO2  :   98 %
+ Resp  :   17 /min
+ BP    :  125/81 mmHg
+ Sample: #227
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 172 us (0.172 ms)
+ Worst alarm latency  : 172 us (0.172 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+/system/bin/inject spike
+inject: spike ON
+# echo FILM-A2-SPK
+FILM-A2-SPK
+# [H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   74 bpm
+ SpO2  :   96 %
+ Resp  :   16 /min
+ BP    :  124/80 mmHg
+ Sample: #230
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 172 us (0.172 ms)
+ Worst alarm latency  : 172 us (0.172 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   92 bpm
+ SpO2  :   92 %
+ Resp  :   16 /min
+ BP    :  123/80 mmHg
+ Sample: #232
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 172 us (0.172 ms)
+ Worst alarm latency  : 172 us (0.172 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  121 bpm
+ SpO2  :   86 %
+ Resp  :   15 /min
+ BP    :  122/79 mmHg
+ Sample: #235
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 2
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 143 us (0.143 ms)
+ Worst alarm latency  : 172 us (0.172 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  137 bpm
+ SpO2  :   84 %
+ Resp  :   15 /min
+ BP    :  122/79 mmHg
+ Sample: #237
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 2
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 67 us (0.067 ms)
+ Worst alarm latency  : 172 us (0.172 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  156 bpm
+ SpO2  :   84 %
+ Resp  :   14 /min
+ BP    :  121/78 mmHg
+ Sample: #240
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 2
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 136 us (0.136 ms)
+ Worst alarm latency  : 172 us (0.172 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  157 bpm
+ SpO2  :   84 %
+ Resp  :   13 /min
+ BP    :  120/78 mmHg
+ Sample: #242
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 2
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 56 us (0.056 ms)
+ Worst alarm latency  : 172 us (0.172 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  155 bpm
+ SpO2  :   84 %
+ Resp  :   13 /min
+ BP    :  119/77 mmHg
+ Sample: #245
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 2
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 144 us (0.144 ms)
+ Worst alarm latency  : 172 us (0.172 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  157 bpm
+ SpO2  :   84 %
+ Resp  :   12 /min
+ BP    :  118/76 mmHg
+ Sample: #248
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 2
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 141 us (0.141 ms)
+ Worst alarm latency  : 172 us (0.172 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+/system/bin/inject stats
+stats: raised=2 missed=0 active=1 last_us=147 worst_us=172
+# echo FILM-A2-ST
+FILM-A2-ST
+# [H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  156 bpm
+ SpO2  :   84 %
+ Resp  :   11 /min
+ BP    :  118/76 mmHg
+ Sample: #250
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 2
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 141 us (0.141 ms)
+ Worst alarm latency  : 172 us (0.172 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+/system/bin/inject clear
+inject: spike OFF
+# echo FILM-A2-CLR
+FILM-A2-CLR
+# [H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  148 bpm
+ SpO2  :   85 %
+ Resp  :   11 /min
+ BP    :  117/75 mmHg
+ Sample: #253
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 2
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 110 us (0.110 ms)
+ Worst alarm latency  : 172 us (0.172 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  136 bpm
+ SpO2  :   87 %
+ Resp  :   12 /min
+ BP    :  116/75 mmHg
+ Sample: #255
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 2
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 139 us (0.139 ms)
+ Worst alarm latency  : 172 us (0.172 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  113 bpm
+ SpO2  :   90 %
+ Resp  :   12 /min
+ BP    :  115/74 mmHg
+ Sample: #258
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 2
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 86 us (0.086 ms)
+ Worst alarm latency  : 172 us (0.172 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   99 bpm
+ SpO2  :   92 %
+ Resp  :   13 /min
+ BP    :  115/74 mmHg
+ Sample: #260
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 2
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 86 us (0.086 ms)
+ Worst alarm latency  : 172 us (0.172 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   80 bpm
+ SpO2  :   95 %
+ Resp  :   14 /min
+ BP    :  114/73 mmHg
+ Sample: #263
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 2
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 86 us (0.086 ms)
+ Worst alarm latency  : 172 us (0.172 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   64 bpm
+ SpO2  :   97 %
+ Resp  :   14 /min
+ BP    :  113/73 mmHg
+ Sample: #265
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 2
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 86 us (0.086 ms)
+ Worst alarm latency  : 172 us (0.172 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+/system/bin/inject spike
+inject: spike ON
+# echo FILM-A3-SPK
+FILM-A3-SPK
+# [H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   80 bpm
+ SpO2  :   96 %
+ Resp  :   15 /min
+ BP    :  112/72 mmHg
+ Sample: #268
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 2
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 86 us (0.086 ms)
+ Worst alarm latency  : 172 us (0.172 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   99 bpm
+ SpO2  :   92 %
+ Resp  :   15 /min
+ BP    :  111/71 mmHg
+ Sample: #270
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 2
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 86 us (0.086 ms)
+ Worst alarm latency  : 172 us (0.172 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  124 bpm
+ SpO2  :   86 %
+ Resp  :   16 /min
+ BP    :  111/71 mmHg
+ Sample: #273
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 3
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 90 us (0.090 ms)
+ Worst alarm latency  : 172 us (0.172 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  143 bpm
+ SpO2  :   84 %
+ Resp  :   17 /min
+ BP    :  112/72 mmHg
+ Sample: #275
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 3
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 155 us (0.155 ms)
+ Worst alarm latency  : 172 us (0.172 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  161 bpm
+ SpO2  :   84 %
+ Resp  :   17 /min
+ BP    :  113/72 mmHg
+ Sample: #278
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 3
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 118 us (0.118 ms)
+ Worst alarm latency  : 172 us (0.172 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  160 bpm
+ SpO2  :   84 %
+ Resp  :   16 /min
+ BP    :  114/73 mmHg
+ Sample: #281
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 3
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 138 us (0.138 ms)
+ Worst alarm latency  : 172 us (0.172 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  162 bpm
+ SpO2  :   84 %
+ Resp  :   16 /min
+ BP    :  115/73 mmHg
+ Sample: #283
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 3
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 80 us (0.080 ms)
+ Worst alarm latency  : 172 us (0.172 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  160 bpm
+ SpO2  :   84 %
+ Resp  :   15 /min
+ BP    :  115/74 mmHg
+ Sample: #286
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 3
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 133 us (0.133 ms)
+ Worst alarm latency  : 172 us (0.172 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+/system/bin/inject stats
+stats: raised=3 missed=0 active=1 last_us=95 worst_us=172
+# echo FILM-A3-ST
+FILM-A3-ST
+# [H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  160 bpm
+ SpO2  :   84 %
+ Resp  :   14 /min
+ BP    :  116/75 mmHg
+ Sample: #288
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 3
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 95 us (0.095 ms)
+ Worst alarm latency  : 172 us (0.172 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+/system/bin/inject clear
+inject: spike OFF
+# echo FILM-A3-CLR
+FILM-A3-CLR
+# [H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  162 bpm
+ SpO2  :   84 %
+ Resp  :   14 /min
+ BP    :  117/75 mmHg
+ Sample: #291
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 3
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 65 us (0.065 ms)
+ Worst alarm latency  : 172 us (0.172 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  146 bpm
+ SpO2  :   86 %
+ Resp  :   13 /min
+ BP    :  118/76 mmHg
+ Sample: #293
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 3
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 138 us (0.138 ms)
+ Worst alarm latency  : 172 us (0.172 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  126 bpm
+ SpO2  :   89 %
+ Resp  :   12 /min
+ BP    :  119/76 mmHg
+ Sample: #296
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 3
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 129 us (0.129 ms)
+ Worst alarm latency  : 172 us (0.172 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  113 bpm
+ SpO2  :   91 %
+ Resp  :   12 /min
+ BP    :  119/77 mmHg
+ Sample: #298
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 3
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 129 us (0.129 ms)
+ Worst alarm latency  : 172 us (0.172 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   90 bpm
+ SpO2  :   94 %
+ Resp  :   11 /min
+ BP    :  120/77 mmHg
+ Sample: #301
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 3
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 129 us (0.129 ms)
+ Worst alarm latency  : 172 us (0.172 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   81 bpm
+ SpO2  :   97 %
+ Resp  :   11 /min
+ BP    :  121/78 mmHg
+ Sample: #304
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 3
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 129 us (0.129 ms)
+ Worst alarm latency  : 172 us (0.172 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+/system/bin/inject spike
+inject: spike ON
+# echo FILM-A4-SPK
+FILM-A4-SPK
+# [H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   76 bpm
+ SpO2  :   98 %
+ Resp  :   12 /min
+ BP    :  122/79 mmHg
+ Sample: #306
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 3
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 129 us (0.129 ms)
+ Worst alarm latency  : 172 us (0.172 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  102 bpm
+ SpO2  :   92 %
+ Resp  :   13 /min
+ BP    :  123/79 mmHg
+ Sample: #309
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 3
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 129 us (0.129 ms)
+ Worst alarm latency  : 172 us (0.172 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  122 bpm
+ SpO2  :   88 %
+ Resp  :   13 /min
+ BP    :  123/80 mmHg
+ Sample: #311
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 4
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 126 us (0.126 ms)
+ Worst alarm latency  : 172 us (0.172 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  147 bpm
+ SpO2  :   84 %
+ Resp  :   14 /min
+ BP    :  124/80 mmHg
+ Sample: #314
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 4
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 115 us (0.115 ms)
+ Worst alarm latency  : 172 us (0.172 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  156 bpm
+ SpO2  :   84 %
+ Resp  :   14 /min
+ BP    :  125/81 mmHg
+ Sample: #316
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 4
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 130 us (0.130 ms)
+ Worst alarm latency  : 172 us (0.172 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  158 bpm
+ SpO2  :   84 %
+ Resp  :   15 /min
+ BP    :  124/81 mmHg
+ Sample: #319
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 4
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 123 us (0.123 ms)
+ Worst alarm latency  : 172 us (0.172 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  156 bpm
+ SpO2  :   84 %
+ Resp  :   16 /min
+ BP    :  124/80 mmHg
+ Sample: #321
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 4
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 131 us (0.131 ms)
+ Worst alarm latency  : 172 us (0.172 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  157 bpm
+ SpO2  :   84 %
+ Resp  :   16 /min
+ BP    :  123/79 mmHg
+ Sample: #324
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 4
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 77 us (0.077 ms)
+ Worst alarm latency  : 205 us (0.205 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+/system/bin/inject stats
+stats: raised=4 missed=0 active=1 last_us=139 worst_us=205
+# echo FILM-A4-ST
+FILM-A4-ST
+# [H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  158 bpm
+ SpO2  :   84 %
+ Resp  :   17 /min
+ BP    :  122/79 mmHg
+ Sample: #326
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 4
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 139 us (0.139 ms)
+ Worst alarm latency  : 205 us (0.205 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+/system/bin/inject clear
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  156 bpm
+ SpO2  :   84 %
+ Resp  :   17 /min
+ BP    :  121/78 mmHg
+ Sample: #329
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 4
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 54 us (0.054 ms)
+ Worst alarm latency  : 205 us (0.205 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+inject: spike OFF
+# echo FILM-A4-CLR
+FILM-A4-CLR
+# [H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  143 bpm
+ SpO2  :   86 %
+ Resp  :   16 /min
+ BP    :  121/78 mmHg
+ Sample: #331
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 4
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 129 us (0.129 ms)
+ Worst alarm latency  : 205 us (0.205 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  122 bpm
+ SpO2  :   89 %
+ Resp  :   15 /min
+ BP    :  120/77 mmHg
+ Sample: #334
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 4
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 127 us (0.127 ms)
+ Worst alarm latency  : 205 us (0.205 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  107 bpm
+ SpO2  :   91 %
+ Resp  :   15 /min
+ BP    :  119/77 mmHg
+ Sample: #336
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 4
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 127 us (0.127 ms)
+ Worst alarm latency  : 205 us (0.205 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   88 bpm
+ SpO2  :   94 %
+ Resp  :   14 /min
+ BP    :  118/76 mmHg
+ Sample: #339
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 4
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 127 us (0.127 ms)
+ Worst alarm latency  : 205 us (0.205 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   65 bpm
+ SpO2  :   97 %
+ Resp  :   13 /min
+ BP    :  117/75 mmHg
+ Sample: #342
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 4
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 127 us (0.127 ms)
+ Worst alarm latency  : 205 us (0.205 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+/system/bin/inject spike
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   71 bpm
+ SpO2  :   98 %
+ Resp  :   13 /min
+ BP    :  116/75 mmHg
+ Sample: #344
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 4
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 127 us (0.127 ms)
+ Worst alarm latency  : 205 us (0.205 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+inject: spike ON
+# echo FILM-A5-SPK
+FILM-A5-SPK
+# [H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  100 bpm
+ SpO2  :   92 %
+ Resp  :   12 /min
+ BP    :  116/74 mmHg
+ Sample: #347
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 4
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 127 us (0.127 ms)
+ Worst alarm latency  : 205 us (0.205 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  116 bpm
+ SpO2  :   88 %
+ Resp  :   12 /min
+ BP    :  115/74 mmHg
+ Sample: #349
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 5
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 82 us (0.082 ms)
+ Worst alarm latency  : 205 us (0.205 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  144 bpm
+ SpO2  :   84 %
+ Resp  :   11 /min
+ BP    :  114/73 mmHg
+ Sample: #352
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 5
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 138 us (0.138 ms)
+ Worst alarm latency  : 205 us (0.205 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  163 bpm
+ SpO2  :   84 %
+ Resp  :   11 /min
+ BP    :  113/73 mmHg
+ Sample: #354
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 5
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 81 us (0.081 ms)
+ Worst alarm latency  : 205 us (0.205 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  161 bpm
+ SpO2  :   84 %
+ Resp  :   12 /min
+ BP    :  112/72 mmHg
+ Sample: #357
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 5
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 130 us (0.130 ms)
+ Worst alarm latency  : 205 us (0.205 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  162 bpm
+ SpO2  :   84 %
+ Resp  :   13 /min
+ BP    :  112/72 mmHg
+ Sample: #359
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 5
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 99 us (0.099 ms)
+ Worst alarm latency  : 205 us (0.205 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  162 bpm
+ SpO2  :   84 %
+ Resp  :   13 /min
+ BP    :  111/71 mmHg
+ Sample: #362
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 5
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 156 us (0.156 ms)
+ Worst alarm latency  : 205 us (0.205 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+/system/bin/inject stats
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  161 bpm
+ SpO2  :   84 %
+ Resp  :   14 /min
+ BP    :  112/71 mmHg
+ Sample: #364
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 5
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 136 us (0.136 ms)
+ Worst alarm latency  : 205 us (0.205 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+stats: raised=5 missed=0 active=1 last_us=136 worst_us=205
+# echo FILM-A5-ST
+FILM-A5-ST
+# [H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  163 bpm
+ SpO2  :   84 %
+ Resp  :   15 /min
+ BP    :  113/72 mmHg
+ Sample: #367
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 5
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 129 us (0.129 ms)
+ Worst alarm latency  : 205 us (0.205 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+/system/bin/inject clear
+inject: spike OFF
+# echo FILM-A5-CLR
+FILM-A5-CLR
+# [H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  148 bpm
+ SpO2  :   86 %
+ Resp  :   15 /min
+ BP    :  113/73 mmHg
+ Sample: #369
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 5
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 87 us (0.087 ms)
+ Worst alarm latency  : 205 us (0.205 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  126 bpm
+ SpO2  :   89 %
+ Resp  :   16 /min
+ BP    :  114/73 mmHg
+ Sample: #372
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 5
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 144 us (0.144 ms)
+ Worst alarm latency  : 205 us (0.205 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  107 bpm
+ SpO2  :   92 %
+ Resp  :   17 /min
+ BP    :  115/74 mmHg
+ Sample: #375
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 5
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 144 us (0.144 ms)
+ Worst alarm latency  : 205 us (0.205 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   91 bpm
+ SpO2  :   94 %
+ Resp  :   17 /min
+ BP    :  116/74 mmHg
+ Sample: #377
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 5
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 144 us (0.144 ms)
+ Worst alarm latency  : 205 us (0.205 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   71 bpm
+ SpO2  :   97 %
+ Resp  :   16 /min
+ BP    :  117/75 mmHg
+ Sample: #380
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 5
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 144 us (0.144 ms)
+ Worst alarm latency  : 205 us (0.205 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   68 bpm
+ SpO2  :   98 %
+ Resp  :   16 /min
+ BP    :  117/75 mmHg
+ Sample: #382
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 5
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 144 us (0.144 ms)
+ Worst alarm latency  : 205 us (0.205 ms)
+/ Supervisor (latest events):
+s  [t=  20.946] START   displayd pid=643091
+y  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+s================================================
+tem/bin/inject stats
+stats: raised=5 missed=0 active=0 last_us=144 worst_us=205
+# echo FILM-AF
+FILM-AF
+# [H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   69 bpm
+ SpO2  :   98 %
+ Resp  :   15 /min
+ BP    :  118/76 mmHg
+ Sample: #385
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 5
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 144 us (0.144 ms)
+ Worst alarm latency  : 205 us (0.205 ms)
+ Supervisor (latest events):
+  [t=  20.946] START   displayd pid=643091
+  [t=  46.801] FAULT   displayd died (signal 9)
+  [t=  47.012] RESTART displayd pid=688147
+================================================
+/system/bin/inject reset
+inject: stats reset
+stats: raised=0 missed=0 active=0 last_us=0 worst_us=0
+# echo FILM-B1RST
+FILM-B1RST
+# pidin arg | grep displayd
+  688147 /system/bin/displayd -f 
+  843799 grep displayd 
+# echo FILM-B1PID
+FILM-B1PID
+# kill -9 688147
+# echo FILM-B1KILL
+FILM-B1KILL
+# /system/bin/inject spike
+inject: spike ON
+# echo FILM-B1SPK
+FILM-B1SPK
+# [t=  98.301] FAULT   displayd died (signal 9)
+[t=  98.513] RESTART displayd pid=872467
+displayd: foreground mode - frames paint this console
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  101 bpm
+ SpO2  :   92 %
+ Resp  :   14 /min
+ BP    :  120/77 mmHg
+ Sample: #389
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 0
+ Alarms missed (>50ms): 0
+ Alarm latency        : no alarm yet
+ Supervisor (latest events):
+  [t=  47.012] RESTART displayd pid=688147
+  [t=  98.301] FAULT   displayd died (signal 9)
+  [t=  98.513] RESTART displayd pid=872467
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  126 bpm
+ SpO2  :   86 %
+ Resp  :   13 /min
+ BP    :  120/78 mmHg
+ Sample: #392
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 141 us (0.141 ms)
+ Worst alarm latency  : 154 us (0.154 ms)
+ Supervisor (latest events):
+  [t=  47.012] RESTART displayd pid=688147
+  [t=  98.301] FAULT   displayd died (signal 9)
+  [t=  98.513] RESTART displayd pid=872467
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  145 bpm
+ SpO2  :   84 %
+ Resp  :   13 /min
+ BP    :  121/78 mmHg
+ Sample: #394
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 162 us (0.162 ms)
+ Worst alarm latency  : 162 us (0.162 ms)
+ Supervisor (latest events):
+  [t=  47.012] RESTART displayd pid=688147
+  [t=  98.301] FAULT   displayd died (signal 9)
+  [t=  98.513] RESTART displayd pid=872467
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  163 bpm
+ SpO2  :   84 %
+ Resp  :   12 /min
+ BP    :  122/79 mmHg
+ Sample: #397
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 159 us (0.159 ms)
+ Worst alarm latency  : 162 us (0.162 ms)
+ Supervisor (latest events):
+  [t=  47.012] RESTART displayd pid=688147
+  [t=  98.301] FAULT   displayd died (signal 9)
+  [t=  98.513] RESTART displayd pid=872467
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  162 bpm
+ SpO2  :   84 %
+ Resp  :   11 /min
+ BP    :  123/79 mmHg
+ Sample: #400
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 131 us (0.131 ms)
+ Worst alarm latency  : 178 us (0.178 ms)
+ Supervisor (latest events):
+  [t=  47.012] RESTART displayd pid=688147
+  [t=  98.301] FAULT   displayd died (signal 9)
+  [t=  98.513] RESTART displayd pid=872467
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  164 bpm
+ SpO2  :   84 %
+ Resp  :   11 /min
+ BP    :  124/80 mmHg
+ Sample: #402
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 396 us (0.396 ms)
+ Worst alarm latency  : 396 us (0.396 ms)
+ Supervisor (latest events):
+  [t=  47.012] RESTART displayd pid=688147
+  [t=  98.301] FAULT   displayd died (signal 9)
+  [t=  98.513] RESTART displayd pid=872467
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  162 bpm
+ SpO2  :   84 %
+ Resp  :   12 /min
+ BP    :  125/81 mmHg
+ Sample: #405
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 138 us (0.138 ms)
+ Worst alarm latency  : 396 us (0.396 ms)
+ Supervisor (latest events):
+  [t=  47.012] RESTART displayd pid=688147
+  [t=  98.301] FAULT   displayd died (signal 9)
+  [t=  98.513] RESTART displayd pid=872467
+================================================
+/system/bin/inject stats
+stats: raised=1 missed=0 active=1 last_us=66 worst_us=396
+# echo FILM-B1ST
+FILM-B1ST
+# [H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  162 bpm
+ SpO2  :   84 %
+ Resp  :   12 /min
+ BP    :  125/81 mmHg
+ Sample: #407
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 71 us (0.071 ms)
+ Worst alarm latency  : 396 us (0.396 ms)
+ Supervisor (latest events):
+  [t=  47.012] RESTART displayd pid=688147
+  [t=  98.301] FAULT   displayd died (signal 9)
+  [t=  98.513] RESTART displayd pid=872467
+================================================
+/system/bin/inject clear
+inject: spike OFF
+# echo FILM-B1CLR
+FILM-B1CLR
+# [H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  157 bpm
+ SpO2  :   85 %
+ Resp  :   13 /min
+ BP    :  124/80 mmHg
+ Sample: #410
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 140 us (0.140 ms)
+ Worst alarm latency  : 396 us (0.396 ms)
+ Supervisor (latest events):
+  [t=  47.012] RESTART displayd pid=688147
+  [t=  98.301] FAULT   displayd died (signal 9)
+  [t=  98.513] RESTART displayd pid=872467
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  141 bpm
+ SpO2  :   87 %
+ Resp  :   13 /min
+ BP    :  123/80 mmHg
+ Sample: #412
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 136 us (0.136 ms)
+ Worst alarm latency  : 396 us (0.396 ms)
+ Supervisor (latest events):
+  [t=  47.012] RESTART displayd pid=688147
+  [t=  98.301] FAULT   displayd died (signal 9)
+  [t=  98.513] RESTART displayd pid=872467
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  121 bpm
+ SpO2  :   90 %
+ Resp  :   14 /min
+ BP    :  122/79 mmHg
+ Sample: #415
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 136 us (0.136 ms)
+ Worst alarm latency  : 396 us (0.396 ms)
+ Supervisor (latest events):
+  [t=  47.012] RESTART displayd pid=688147
+  [t=  98.301] FAULT   displayd died (signal 9)
+  [t=  98.513] RESTART displayd pid=872467
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  108 bpm
+ SpO2  :   92 %
+ Resp  :   15 /min
+ BP    :  122/79 mmHg
+ Sample: #417
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 136 us (0.136 ms)
+ Worst alarm latency  : 396 us (0.396 ms)
+ Supervisor (latest events):
+  [t=  47.012] RESTART displayd pid=688147
+  [t=  98.301] FAULT   displayd died (signal 9)
+  [t=  98.513] RESTART displayd pid=872467
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   85 bpm
+ SpO2  :   95 %
+ Resp  :   15 /min
+ BP    :  121/78 mmHg
+ Sample: #420
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 136 us (0.136 ms)
+ Worst alarm latency  : 396 us (0.396 ms)
+ Supervisor (latest events):
+  [t=  47.012] RESTART displayd pid=688147
+  [t=  98.301] FAULT   displayd died (signal 9)
+  [t=  98.513] RESTART displayd pid=872467
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   72 bpm
+ SpO2  :   97 %
+ Resp  :   16 /min
+ BP    :  120/78 mmHg
+ Sample: #422
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 136 us (0.136 ms)
+ Worst alarm latency  : 396 us (0.396 ms)
+ Supervisor (latest events):
+  [t=  47.012] RESTART displayd pid=688147
+  [t=  98.301] FAULT   displayd died (signal 9)
+  [t=  98.513] RESTART displayd pid=872467
+================================================
+/system/bin/inject reset
+inject: stats reset
+stats: raised=0 missed=0 active=0 last_us=0 worst_us=0
+# echo FILM-B2RST
+FILM-B2RST
+# pidin arg | grep displayd
+  872467 /system/bin/displayd -f 
+  897046 grep displayd 
+# echo FILM-B2PID
+FILM-B2PID
+# kill -9 872467
+# echo FILM-B2KILL
+FILM-B2KILL
+# /system/bin/inject spike
+inject: spike ON
+# echo FILM-B2SPK
+FILM-B2SPK
+# [t= 105.800] FAULT   displayd died (signal 9)
+[t= 106.009] RESTART displayd pid=925715
+displayd: foreground mode - frames paint this console
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   95 bpm
+ SpO2  :   94 %
+ Resp  :   17 /min
+ BP    :  119/77 mmHg
+ Sample: #427
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 0
+ Alarms missed (>50ms): 0
+ Alarm latency        : no alarm yet
+ Supervisor (latest events):
+  [t=  98.513] RESTART displayd pid=872467
+  [t= 105.800] FAULT   displayd died (signal 9)
+  [t= 106.009] RESTART displayd pid=925715
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  114 bpm
+ SpO2  :   90 %
+ Resp  :   17 /min
+ BP    :  118/76 mmHg
+ Sample: #429
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 0
+ Alarms missed (>50ms): 0
+ Alarm latency        : no alarm yet
+ Supervisor (latest events):
+  [t=  98.513] RESTART displayd pid=872467
+  [t= 105.800] FAULT   displayd died (signal 9)
+  [t= 106.009] RESTART displayd pid=925715
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  141 bpm
+ SpO2  :   84 %
+ Resp  :   16 /min
+ BP    :  117/75 mmHg
+ Sample: #432
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 129 us (0.129 ms)
+ Worst alarm latency  : 129 us (0.129 ms)
+ Supervisor (latest events):
+  [t=  98.513] RESTART displayd pid=872467
+  [t= 105.800] FAULT   displayd died (signal 9)
+  [t= 106.009] RESTART displayd pid=925715
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  158 bpm
+ SpO2  :   84 %
+ Resp  :   15 /min
+ BP    :  116/75 mmHg
+ Sample: #434
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 139 us (0.139 ms)
+ Worst alarm latency  : 139 us (0.139 ms)
+ Supervisor (latest events):
+  [t=  98.513] RESTART displayd pid=872467
+  [t= 105.800] FAULT   displayd died (signal 9)
+  [t= 106.009] RESTART displayd pid=925715
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  160 bpm
+ SpO2  :   84 %
+ Resp  :   15 /min
+ BP    :  116/74 mmHg
+ Sample: #437
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 155 us (0.155 ms)
+ Worst alarm latency  : 155 us (0.155 ms)
+ Supervisor (latest events):
+  [t=  98.513] RESTART displayd pid=872467
+  [t= 105.800] FAULT   displayd died (signal 9)
+  [t= 106.009] RESTART displayd pid=925715
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  159 bpm
+ SpO2  :   84 %
+ Resp  :   14 /min
+ BP    :  115/74 mmHg
+ Sample: #439
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 143 us (0.143 ms)
+ Worst alarm latency  : 167 us (0.167 ms)
+ Supervisor (latest events):
+  [t=  98.513] RESTART displayd pid=872467
+  [t= 105.800] FAULT   displayd died (signal 9)
+  [t= 106.009] RESTART displayd pid=925715
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  158 bpm
+ SpO2  :   84 %
+ Resp  :   13 /min
+ BP    :  114/73 mmHg
+ Sample: #442
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 150 us (0.150 ms)
+ Worst alarm latency  : 167 us (0.167 ms)
+ Supervisor (latest events):
+  [t=  98.513] RESTART displayd pid=872467
+  [t= 105.800] FAULT   displayd died (signal 9)
+  [t= 106.009] RESTART displayd pid=925715
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  160 bpm
+ SpO2  :   84 %
+ Resp  :   13 /min
+ BP    :  113/73 mmHg
+ Sample: #444
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 146 us (0.146 ms)
+ Worst alarm latency  : 167 us (0.167 ms)
+ Supervisor (latest events):
+  [t=  98.513] RESTART displayd pid=872467
+  [t= 105.800] FAULT   displayd died (signal 9)
+  [t= 106.009] RESTART displayd pid=925715
+================================================
+/system/bin/inject stats
+stats: raised=1 missed=0 active=1 last_us=79 worst_us=167
+# echo FILM-B2ST
+FILM-B2ST
+# [H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  158 bpm
+ SpO2  :   84 %
+ Resp  :   12 /min
+ BP    :  112/72 mmHg
+ Sample: #447
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 163 us (0.163 ms)
+ Worst alarm latency  : 167 us (0.167 ms)
+ Supervisor (latest events):
+  [t=  98.513] RESTART displayd pid=872467
+  [t= 105.800] FAULT   displayd died (signal 9)
+  [t= 106.009] RESTART displayd pid=925715
+================================================
+/system/bin/inject clear
+inject: spike OFF
+# echo FILM-B2CLR
+FILM-B2CLR
+# [H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  151 bpm
+ SpO2  :   85 %
+ Resp  :   12 /min
+ BP    :  112/72 mmHg
+ Sample: #449
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 74 us (0.074 ms)
+ Worst alarm latency  : 213 us (0.213 ms)
+ Supervisor (latest events):
+  [t=  98.513] RESTART displayd pid=872467
+  [t= 105.800] FAULT   displayd died (signal 9)
+  [t= 106.009] RESTART displayd pid=925715
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  132 bpm
+ SpO2  :   88 %
+ Resp  :   11 /min
+ BP    :  111/71 mmHg
+ Sample: #452
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 133 us (0.133 ms)
+ Worst alarm latency  : 213 us (0.213 ms)
+ Supervisor (latest events):
+  [t=  98.513] RESTART displayd pid=872467
+  [t= 105.800] FAULT   displayd died (signal 9)
+  [t= 106.009] RESTART displayd pid=925715
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  109 bpm
+ SpO2  :   91 %
+ Resp  :   12 /min
+ BP    :  112/72 mmHg
+ Sample: #455
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 115 us (0.115 ms)
+ Worst alarm latency  : 213 us (0.213 ms)
+ Supervisor (latest events):
+  [t=  98.513] RESTART displayd pid=872467
+  [t= 105.800] FAULT   displayd died (signal 9)
+  [t= 106.009] RESTART displayd pid=925715
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   96 bpm
+ SpO2  :   93 %
+ Resp  :   12 /min
+ BP    :  113/72 mmHg
+ Sample: #457
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 115 us (0.115 ms)
+ Worst alarm latency  : 213 us (0.213 ms)
+ Supervisor (latest events):
+  [t=  98.513] RESTART displayd pid=872467
+  [t= 105.800] FAULT   displayd died (signal 9)
+  [t= 106.009] RESTART displayd pid=925715
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   75 bpm
+ SpO2  :   96 %
+ Resp  :   13 /min
+ BP    :  114/73 mmHg
+ Sample: #460
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 115 us (0.115 ms)
+ Worst alarm latency  : 213 us (0.213 ms)
+ Supervisor (latest events):
+  [t=  98.513] RESTART displayd pid=872467
+  [t= 105.800] FAULT   displayd died (signal 9)
+  [t= 106.009] RESTART displayd pid=925715
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   70 bpm
+ SpO2  :   98 %
+ Resp  :   13 /min
+ BP    :  114/73 mmHg
+ Sample: #462
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 115 us (0.115 ms)
+ Worst alarm latency  : 213 us (0.213 ms)
+ Supervisor (latest events):
+  [t=  98.513] RESTART displayd pid=872467
+  [t= 105.800] FAULT   displayd died (signal 9)
+  [t= 106.009] RESTART displayd pid=925715
+================================================
+/system/bin/inject reset
+inject: stats reset
+stats: raised=0 missed=0 active=0 last_us=0 worst_us=0
+# echo FILM-B3RST
+FILM-B3RST
+# pidin arg | grep displayd
+  925715 /system/bin/displayd -f 
+  950294 grep displayd 
+# echo FILM-B3PID
+FILM-B3PID
+# kill -9 925715
+# echo FILM-B3KILL
+FILM-B3KILL
+# /system/bin/inject spike
+inject: spike ON
+# echo FILM-B3SPK
+FILM-B3SPK
+# [t= 113.801] FAULT   displayd died (signal 9)
+[t= 114.010] RESTART displayd pid=978963
+displayd: foreground mode - frames paint this console
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   86 bpm
+ SpO2  :   94 %
+ Resp  :   14 /min
+ BP    :  115/74 mmHg
+ Sample: #466
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 0
+ Alarms missed (>50ms): 0
+ Alarm latency        : no alarm yet
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  111 bpm
+ SpO2  :   88 %
+ Resp  :   15 /min
+ BP    :  116/75 mmHg
+ Sample: #469
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 143 us (0.143 ms)
+ Worst alarm latency  : 143 us (0.143 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  130 bpm
+ SpO2  :   84 %
+ Resp  :   16 /min
+ BP    :  117/75 mmHg
+ Sample: #471
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 148 us (0.148 ms)
+ Worst alarm latency  : 148 us (0.148 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  157 bpm
+ SpO2  :   84 %
+ Resp  :   16 /min
+ BP    :  118/76 mmHg
+ Sample: #474
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 144 us (0.144 ms)
+ Worst alarm latency  : 206 us (0.206 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  156 bpm
+ SpO2  :   84 %
+ Resp  :   17 /min
+ BP    :  119/77 mmHg
+ Sample: #477
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 161 us (0.161 ms)
+ Worst alarm latency  : 206 us (0.206 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  158 bpm
+ SpO2  :   84 %
+ Resp  :   17 /min
+ BP    :  120/77 mmHg
+ Sample: #479
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 130 us (0.130 ms)
+ Worst alarm latency  : 206 us (0.206 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  156 bpm
+ SpO2  :   84 %
+ Resp  :   16 /min
+ BP    :  120/78 mmHg
+ Sample: #482
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 155 us (0.155 ms)
+ Worst alarm latency  : 206 us (0.206 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  156 bpm
+ SpO2  :   84 %
+ Resp  :   15 /min
+ BP    :  121/78 mmHg
+ Sample: #484
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 139 us (0.139 ms)
+ Worst alarm latency  : 206 us (0.206 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+/system/bin/inject stats
+stats: raised=1 missed=0 active=1 last_us=53 worst_us=206
+# echo FILM-B3ST
+FILM-B3ST
+# [H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  158 bpm
+ SpO2  :   84 %
+ Resp  :   15 /min
+ BP    :  122/79 mmHg
+ Sample: #487
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 128 us (0.128 ms)
+ Worst alarm latency  : 206 us (0.206 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+/system/bin/inject clear
+inject: spike OFF
+# echo FILM-B3CLR
+FILM-B3CLR
+# [H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  142 bpm
+ SpO2  :   86 %
+ Resp  :   14 /min
+ BP    :  123/79 mmHg
+ Sample: #489
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 156 us (0.156 ms)
+ Worst alarm latency  : 206 us (0.206 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  122 bpm
+ SpO2  :   89 %
+ Resp  :   13 /min
+ BP    :  124/80 mmHg
+ Sample: #492
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 155 us (0.155 ms)
+ Worst alarm latency  : 206 us (0.206 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  109 bpm
+ SpO2  :   91 %
+ Resp  :   13 /min
+ BP    :  124/80 mmHg
+ Sample: #494
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 155 us (0.155 ms)
+ Worst alarm latency  : 206 us (0.206 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   86 bpm
+ SpO2  :   94 %
+ Resp  :   12 /min
+ BP    :  125/81 mmHg
+ Sample: #497
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 155 us (0.155 ms)
+ Worst alarm latency  : 206 us (0.206 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   73 bpm
+ SpO2  :   96 %
+ Resp  :   12 /min
+ BP    :  124/81 mmHg
+ Sample: #499
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 155 us (0.155 ms)
+ Worst alarm latency  : 206 us (0.206 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   72 bpm
+ SpO2  :   98 %
+ Resp  :   11 /min
+ BP    :  123/80 mmHg
+ Sample: #502
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 155 us (0.155 ms)
+ Worst alarm latency  : 206 us (0.206 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+/system/bin/inject reset
+inject: stats reset
+stats: raised=0 missed=0 active=0 last_us=0 worst_us=0
+# echo FILM-CRST
+FILM-CRST
+# /system/bin/inject spike
+inject: spike ON
+# echo FILM-C1-SPK
+FILM-C1-SPK
+# [H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   82 bpm
+ SpO2  :   94 %
+ Resp  :   12 /min
+ BP    :  122/79 mmHg
+ Sample: #505
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 0
+ Alarms missed (>50ms): 0
+ Alarm latency        : no alarm yet
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  102 bpm
+ SpO2  :   90 %
+ Resp  :   12 /min
+ BP    :  122/79 mmHg
+ Sample: #507
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 0
+ Alarms missed (>50ms): 0
+ Alarm latency        : no alarm yet
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  127 bpm
+ SpO2  :   84 %
+ Resp  :   13 /min
+ BP    :  121/78 mmHg
+ Sample: #510
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 132 us (0.132 ms)
+ Worst alarm latency  : 132 us (0.132 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  145 bpm
+ SpO2  :   84 %
+ Resp  :   13 /min
+ BP    :  120/78 mmHg
+ Sample: #512
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 135 us (0.135 ms)
+ Worst alarm latency  : 135 us (0.135 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  156 bpm
+ SpO2  :   84 %
+ Resp  :   14 /min
+ BP    :  119/77 mmHg
+ Sample: #515
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 130 us (0.130 ms)
+ Worst alarm latency  : 184 us (0.184 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  154 bpm
+ SpO2  :   84 %
+ Resp  :   15 /min
+ BP    :  119/77 mmHg
+ Sample: #517
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 132 us (0.132 ms)
+ Worst alarm latency  : 184 us (0.184 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  155 bpm
+ SpO2  :   84 %
+ Resp  :   15 /min
+ BP    :  118/76 mmHg
+ Sample: #520
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 186 us (0.186 ms)
+ Worst alarm latency  : 186 us (0.186 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  156 bpm
+ SpO2  :   84 %
+ Resp  :   16 /min
+ BP    :  117/75 mmHg
+ Sample: #522
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 145 us (0.145 ms)
+ Worst alarm latency  : 186 us (0.186 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+/system/bin/inject stats
+stats: raised=1 missed=0 active=1 last_us=54 worst_us=186
+# echo FILM-C1-ST
+FILM-C1-ST
+# [H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  154 bpm
+ SpO2  :   84 %
+ Resp  :   17 /min
+ BP    :  116/75 mmHg
+ Sample: #525
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 124 us (0.124 ms)
+ Worst alarm latency  : 186 us (0.186 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+/system/bin/inject clear
+inject: spike OFF
+# echo FILM-C1-CLR
+FILM-C1-CLR
+# [H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  148 bpm
+ SpO2  :   85 %
+ Resp  :   17 /min
+ BP    :  116/74 mmHg
+ Sample: #527
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 148 us (0.148 ms)
+ Worst alarm latency  : 186 us (0.186 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  127 bpm
+ SpO2  :   88 %
+ Resp  :   16 /min
+ BP    :  115/74 mmHg
+ Sample: #530
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 119 us (0.119 ms)
+ Worst alarm latency  : 186 us (0.186 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  112 bpm
+ SpO2  :   90 %
+ Resp  :   16 /min
+ BP    :  114/73 mmHg
+ Sample: #532
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 142 us (0.142 ms)
+ Worst alarm latency  : 186 us (0.186 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   93 bpm
+ SpO2  :   93 %
+ Resp  :   15 /min
+ BP    :  113/73 mmHg
+ Sample: #535
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 142 us (0.142 ms)
+ Worst alarm latency  : 186 us (0.186 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   70 bpm
+ SpO2  :   96 %
+ Resp  :   14 /min
+ BP    :  112/72 mmHg
+ Sample: #538
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 142 us (0.142 ms)
+ Worst alarm latency  : 186 us (0.186 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   76 bpm
+ SpO2  :   98 %
+ Resp  :   14 /min
+ BP    :  111/71 mmHg
+ Sample: #540
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 142 us (0.142 ms)
+ Worst alarm latency  : 186 us (0.186 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+/system/bin/inject spike
+inject: spike ON
+# echo FILM-C2-SPK
+FILM-C2-SPK
+# [H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   83 bpm
+ SpO2  :   96 %
+ Resp  :   13 /min
+ BP    :  111/71 mmHg
+ Sample: #543
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 142 us (0.142 ms)
+ Worst alarm latency  : 186 us (0.186 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   99 bpm
+ SpO2  :   92 %
+ Resp  :   13 /min
+ BP    :  112/72 mmHg
+ Sample: #545
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 1
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 142 us (0.142 ms)
+ Worst alarm latency  : 186 us (0.186 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  127 bpm
+ SpO2  :   86 %
+ Resp  :   12 /min
+ BP    :  113/72 mmHg
+ Sample: #548
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 2
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 143 us (0.143 ms)
+ Worst alarm latency  : 186 us (0.186 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  146 bpm
+ SpO2  :   84 %
+ Resp  :   11 /min
+ BP    :  114/73 mmHg
+ Sample: #550
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 2
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 54 us (0.054 ms)
+ Worst alarm latency  : 186 us (0.186 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  162 bpm
+ SpO2  :   84 %
+ Resp  :   11 /min
+ BP    :  115/73 mmHg
+ Sample: #553
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 2
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 148 us (0.148 ms)
+ Worst alarm latency  : 186 us (0.186 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  163 bpm
+ SpO2  :   84 %
+ Resp  :   12 /min
+ BP    :  115/74 mmHg
+ Sample: #555
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 2
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 67 us (0.067 ms)
+ Worst alarm latency  : 186 us (0.186 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  163 bpm
+ SpO2  :   84 %
+ Resp  :   12 /min
+ BP    :  116/75 mmHg
+ Sample: #558
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 2
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 280 us (0.280 ms)
+ Worst alarm latency  : 280 us (0.280 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  162 bpm
+ SpO2  :   84 %
+ Resp  :   13 /min
+ BP    :  117/75 mmHg
+ Sample: #560
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 2
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 104 us (0.104 ms)
+ Worst alarm latency  : 280 us (0.280 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+/system/bin/inject stats
+stats: raised=2 missed=0 active=1 last_us=151 worst_us=280
+# echo FILM-C2-ST
+FILM-C2-ST
+# [H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  164 bpm
+ SpO2  :   84 %
+ Resp  :   14 /min
+ BP    :  118/76 mmHg
+ Sample: #563
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 2
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 143 us (0.143 ms)
+ Worst alarm latency  : 280 us (0.280 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+/system/bin/inject clear
+inject: spike OFF
+# echo FILM-C2-CLR
+FILM-C2-CLR
+# [H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  163 bpm
+ SpO2  :   84 %
+ Resp  :   14 /min
+ BP    :  118/76 mmHg
+ Sample: #565
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 2
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 65 us (0.065 ms)
+ Worst alarm latency  : 280 us (0.280 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  141 bpm
+ SpO2  :   87 %
+ Resp  :   15 /min
+ BP    :  119/77 mmHg
+ Sample: #568
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 2
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 160 us (0.160 ms)
+ Worst alarm latency  : 280 us (0.280 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  122 bpm
+ SpO2  :   90 %
+ Resp  :   16 /min
+ BP    :  120/77 mmHg
+ Sample: #571
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 2
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 80 us (0.080 ms)
+ Worst alarm latency  : 280 us (0.280 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  106 bpm
+ SpO2  :   92 %
+ Resp  :   16 /min
+ BP    :  121/78 mmHg
+ Sample: #573
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 2
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 80 us (0.080 ms)
+ Worst alarm latency  : 280 us (0.280 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   86 bpm
+ SpO2  :   95 %
+ Resp  :   17 /min
+ BP    :  122/79 mmHg
+ Sample: #576
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 2
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 80 us (0.080 ms)
+ Worst alarm latency  : 280 us (0.280 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   73 bpm
+ SpO2  :   97 %
+ Resp  :   17 /min
+ BP    :  122/79 mmHg
+ Sample: #578
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 2
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 80 us (0.080 ms)
+ Worst alarm latency  : 280 us (0.280 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+/system/bin/inject spike
+inject: spike ON
+# echo FILM-C3-SPK
+FILM-C3-SPK
+# [H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   76 bpm
+ SpO2  :   96 %
+ Resp  :   16 /min
+ BP    :  123/80 mmHg
+ Sample: #581
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 2
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 80 us (0.080 ms)
+ Worst alarm latency  : 280 us (0.280 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   95 bpm
+ SpO2  :   92 %
+ Resp  :   16 /min
+ BP    :  124/80 mmHg
+ Sample: #583
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 2
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 80 us (0.080 ms)
+ Worst alarm latency  : 280 us (0.280 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  122 bpm
+ SpO2  :   86 %
+ Resp  :   15 /min
+ BP    :  125/81 mmHg
+ Sample: #586
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 3
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 76 us (0.076 ms)
+ Worst alarm latency  : 280 us (0.280 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  139 bpm
+ SpO2  :   84 %
+ Resp  :   14 /min
+ BP    :  125/81 mmHg
+ Sample: #588
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 3
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 138 us (0.138 ms)
+ Worst alarm latency  : 280 us (0.280 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  159 bpm
+ SpO2  :   84 %
+ Resp  :   14 /min
+ BP    :  124/80 mmHg
+ Sample: #591
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 3
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 132 us (0.132 ms)
+ Worst alarm latency  : 280 us (0.280 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  158 bpm
+ SpO2  :   84 %
+ Resp  :   13 /min
+ BP    :  123/80 mmHg
+ Sample: #593
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 3
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 165 us (0.165 ms)
+ Worst alarm latency  : 280 us (0.280 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  157 bpm
+ SpO2  :   84 %
+ Resp  :   12 /min
+ BP    :  122/79 mmHg
+ Sample: #596
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 3
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 154 us (0.154 ms)
+ Worst alarm latency  : 280 us (0.280 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  159 bpm
+ SpO2  :   84 %
+ Resp  :   12 /min
+ BP    :  121/78 mmHg
+ Sample: #599
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 3
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 117 us (0.117 ms)
+ Worst alarm latency  : 280 us (0.280 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+/system/bin/inject stats
+stats: raised=3 missed=0 active=1 last_us=114 worst_us=280
+# echo FILM-C3-ST
+FILM-C3-ST
+# [H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  157 bpm
+ SpO2  :   84 %
+ Resp  :   11 /min
+ BP    :  121/78 mmHg
+ Sample: #601
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 3
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 72 us (0.072 ms)
+ Worst alarm latency  : 280 us (0.280 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+/system/bin/inject clear
+inject: spike OFF
+# echo FILM-C3-CLR
+FILM-C3-CLR
+# [H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  151 bpm
+ SpO2  :   85 %
+ Resp  :   11 /min
+ BP    :  120/77 mmHg
+ Sample: #604
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 3
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 119 us (0.119 ms)
+ Worst alarm latency  : 280 us (0.280 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  138 bpm
+ SpO2  :   87 %
+ Resp  :   12 /min
+ BP    :  119/77 mmHg
+ Sample: #606
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 3
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 140 us (0.140 ms)
+ Worst alarm latency  : 280 us (0.280 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  115 bpm
+ SpO2  :   90 %
+ Resp  :   13 /min
+ BP    :  118/76 mmHg
+ Sample: #609
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 3
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 140 us (0.140 ms)
+ Worst alarm latency  : 280 us (0.280 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  102 bpm
+ SpO2  :   92 %
+ Resp  :   13 /min
+ BP    :  117/76 mmHg
+ Sample: #611
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 3
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 140 us (0.140 ms)
+ Worst alarm latency  : 280 us (0.280 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   81 bpm
+ SpO2  :   95 %
+ Resp  :   14 /min
+ BP    :  116/75 mmHg
+ Sample: #614
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 3
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 140 us (0.140 ms)
+ Worst alarm latency  : 280 us (0.280 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   66 bpm
+ SpO2  :   97 %
+ Resp  :   14 /min
+ BP    :  116/75 mmHg
+ Sample: #616
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 3
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 140 us (0.140 ms)
+ Worst alarm latency  : 280 us (0.280 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+/system/bin/inject spike
+inject: spike ON
+# echo FILM-C4-SPK
+FILM-C4-SPK
+# [H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   73 bpm
+ SpO2  :   96 %
+ Resp  :   15 /min
+ BP    :  115/74 mmHg
+ Sample: #619
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 3
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 140 us (0.140 ms)
+ Worst alarm latency  : 280 us (0.280 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   90 bpm
+ SpO2  :   92 %
+ Resp  :   16 /min
+ BP    :  114/73 mmHg
+ Sample: #621
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 3
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 140 us (0.140 ms)
+ Worst alarm latency  : 280 us (0.280 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  116 bpm
+ SpO2  :   86 %
+ Resp  :   16 /min
+ BP    :  113/73 mmHg
+ Sample: #624
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 4
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 133 us (0.133 ms)
+ Worst alarm latency  : 280 us (0.280 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  136 bpm
+ SpO2  :   84 %
+ Resp  :   17 /min
+ BP    :  113/72 mmHg
+ Sample: #626
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 4
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 135 us (0.135 ms)
+ Worst alarm latency  : 280 us (0.280 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  161 bpm
+ SpO2  :   84 %
+ Resp  :   17 /min
+ BP    :  112/72 mmHg
+ Sample: #629
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 4
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 139 us (0.139 ms)
+ Worst alarm latency  : 280 us (0.280 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  161 bpm
+ SpO2  :   84 %
+ Resp  :   16 /min
+ BP    :  111/71 mmHg
+ Sample: #631
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 4
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 129 us (0.129 ms)
+ Worst alarm latency  : 280 us (0.280 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  163 bpm
+ SpO2  :   84 %
+ Resp  :   15 /min
+ BP    :  112/71 mmHg
+ Sample: #634
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 4
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 132 us (0.132 ms)
+ Worst alarm latency  : 280 us (0.280 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  161 bpm
+ SpO2  :   84 %
+ Resp  :   15 /min
+ BP    :  113/72 mmHg
+ Sample: #637
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 4
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 99 us (0.099 ms)
+ Worst alarm latency  : 280 us (0.280 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+/system/bin/inject stats
+stats: raised=4 missed=0 active=1 last_us=236 worst_us=280
+# echo FILM-C4-ST
+FILM-C4-ST
+# [H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  162 bpm
+ SpO2  :   84 %
+ Resp  :   14 /min
+ BP    :  113/73 mmHg
+ Sample: #639
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 4
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 236 us (0.236 ms)
+ Worst alarm latency  : 280 us (0.280 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+/system/bin/inject clear
+inject: spike OFF
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  155 bpm
+ SpO2  :   85 %
+ Resp  :   13 /min
+ BP    :  114/73 mmHg
+ Sample: #642
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 4
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 94 us (0.094 ms)
+ Worst alarm latency  : 280 us (0.280 ms)
+# echo FI Supervisor (latest events):
+L  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+M  [t= 114.010] RESTART displayd pid=978963
+================================================
+-C4-CLR
+FILM-C4-CLR
+# [H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  140 bpm
+ SpO2  :   87 %
+ Resp  :   13 /min
+ BP    :  115/74 mmHg
+ Sample: #644
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 4
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 149 us (0.149 ms)
+ Worst alarm latency  : 280 us (0.280 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  127 bpm
+ SpO2  :   89 %
+ Resp  :   12 /min
+ BP    :  115/74 mmHg
+ Sample: #646
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 4
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 76 us (0.076 ms)
+ Worst alarm latency  : 280 us (0.280 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  106 bpm
+ SpO2  :   92 %
+ Resp  :   12 /min
+ BP    :  116/75 mmHg
+ Sample: #649
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 4
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 72 us (0.072 ms)
+ Worst alarm latency  : 280 us (0.280 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   84 bpm
+ SpO2  :   95 %
+ Resp  :   11 /min
+ BP    :  117/75 mmHg
+ Sample: #652
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 4
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 72 us (0.072 ms)
+ Worst alarm latency  : 280 us (0.280 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   72 bpm
+ SpO2  :   97 %
+ Resp  :   11 /min
+ BP    :  118/76 mmHg
+ Sample: #654
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 4
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 72 us (0.072 ms)
+ Worst alarm latency  : 280 us (0.280 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+/system/bin/inject spike
+inject: spike ON
+# echo FILM-C5-SPK
+FILM-C5-SPK
+# [H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   85 bpm
+ SpO2  :   96 %
+ Resp  :   12 /min
+ BP    :  119/77 mmHg
+ Sample: #657
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 4
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 72 us (0.072 ms)
+ Worst alarm latency  : 280 us (0.280 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  103 bpm
+ SpO2  :   92 %
+ Resp  :   13 /min
+ BP    :  120/77 mmHg
+ Sample: #659
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 4
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 72 us (0.072 ms)
+ Worst alarm latency  : 280 us (0.280 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  132 bpm
+ SpO2  :   86 %
+ Resp  :   13 /min
+ BP    :  120/78 mmHg
+ Sample: #662
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 5
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 181 us (0.181 ms)
+ Worst alarm latency  : 280 us (0.280 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  148 bpm
+ SpO2  :   84 %
+ Resp  :   14 /min
+ BP    :  121/78 mmHg
+ Sample: #664
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 5
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 114 us (0.114 ms)
+ Worst alarm latency  : 280 us (0.280 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  158 bpm
+ SpO2  :   84 %
+ Resp  :   15 /min
+ BP    :  122/79 mmHg
+ Sample: #667
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 5
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 132 us (0.132 ms)
+ Worst alarm latency  : 280 us (0.280 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  159 bpm
+ SpO2  :   84 %
+ Resp  :   15 /min
+ BP    :  123/79 mmHg
+ Sample: #669
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 5
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 160 us (0.160 ms)
+ Worst alarm latency  : 280 us (0.280 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  157 bpm
+ SpO2  :   84 %
+ Resp  :   16 /min
+ BP    :  124/80 mmHg
+ Sample: #672
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 5
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 140 us (0.140 ms)
+ Worst alarm latency  : 280 us (0.280 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  158 bpm
+ SpO2  :   84 %
+ Resp  :   16 /min
+ BP    :  124/80 mmHg
+ Sample: #674
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 5
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 140 us (0.140 ms)
+ Worst alarm latency  : 280 us (0.280 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+/system/bin/inject stats
+stats: raised=5 missed=0 active=1 last_us=98 worst_us=280
+# echo FILM-C5-ST
+FILM-C5-ST
+# [H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  158 bpm
+ SpO2  :   84 %
+ Resp  :   17 /min
+ BP    :  125/81 mmHg
+ Sample: #677
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 5
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 98 us (0.098 ms)
+ Worst alarm latency  : 280 us (0.280 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+/system/bin/inject clear
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  157 bpm
+ SpO2  :   84 %
+ Resp  :   17 /min
+ BP    :  124/81 mmHg
+ Sample: #679
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 5
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 118 us (0.118 ms)
+ Worst alarm latency  : 280 us (0.280 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+inject: spike OFF
+# echo FILM-C5-CLR
+FILM-C5-CLR
+# [H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  145 bpm
+ SpO2  :   86 %
+ Resp  :   16 /min
+ BP    :  123/80 mmHg
+ Sample: #682
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 5
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 100 us (0.100 ms)
+ Worst alarm latency  : 280 us (0.280 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  122 bpm
+ SpO2  :   89 %
+ Resp  :   15 /min
+ BP    :  122/79 mmHg
+ Sample: #685
+------------------------------------------------
+ ALARM : *** ACTIVE ***
+ Alarms raised        : 5
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 137 us (0.137 ms)
+ Worst alarm latency  : 280 us (0.280 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :  108 bpm
+ SpO2  :   91 %
+ Resp  :   15 /min
+ BP    :  122/79 mmHg
+ Sample: #687
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 5
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 137 us (0.137 ms)
+ Worst alarm latency  : 280 us (0.280 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   89 bpm
+ SpO2  :   94 %
+ Resp  :   14 /min
+ BP    :  121/78 mmHg
+ Sample: #690
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 5
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 137 us (0.137 ms)
+ Worst alarm latency  : 280 us (0.280 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   73 bpm
+ SpO2  :   96 %
+ Resp  :   13 /min
+ BP    :  120/78 mmHg
+ Sample: #692
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 5
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 137 us (0.137 ms)
+ Worst alarm latency  : 280 us (0.280 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+/system/bin/inject stats
+[H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   73 bpm
+ SpO2  :   98 %
+ Resp  :   13 /min
+ BP    :  119/77 mmHg
+ Sample: #695
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 5
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 137 us (0.137 ms)
+ Worst alarm latency  : 280 us (0.280 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================
+stats: raised=5 missed=0 active=0 last_us=137 worst_us=280
+# echo FILM-CF
+FILM-CF
+# [H[2J===== Crash-Proof Patient Monitor - QNX 8.0 =====
+ HR    :   70 bpm
+ SpO2  :   98 %
+ Resp  :   12 /min
+ BP    :  119/77 mmHg
+ Sample: #697
+------------------------------------------------
+ ALARM : none
+ Alarms raised        : 5
+ Alarms missed (>50ms): 0
+ Last alarm latency   : 137 us (0.137 ms)
+ Worst alarm latency  : 280 us (0.280 ms)
+ Supervisor (latest events):
+  [t= 106.009] RESTART displayd pid=925715
+  [t= 113.801] FAULT   displayd died (signal 9)
+  [t= 114.010] RESTART displayd pid=978963
+================================================

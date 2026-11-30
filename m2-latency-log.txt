@@ -1,0 +1,333 @@
+
+non UEFI or UEFI+CSM boot
+ACPI table not found (0x4746434d)
+System behaves poorly without PCID support.
+overriding mask for controller 2, vector_base 0
+---> Starting slogger2
+---> Starting PCI Services
+---> Starting fsevmgr
+---> Starting devb
+# Path=0 - Intel 82371SB
+---> Mounting file systems
+ target=0 lun=0     Direct-Access(0) -          QEMU HARDDISK    Rev: 2.5+
+Path=1 - Intel 82371SB
+ target=0 lun=0            CD-ROM(5) - QEMU     QEMU DVD-ROM     Rev: 2.5+
+---> Mounting file systems
+---> Starting Networking
+---> Starting sshd
+Memory fault (core dumped) 
+---> Starting misc
+=== Starting Crash-Proof Patient Monitor (supervisord) ===
+
+To exit QEMU, type <ctrl>a x
+
+[?7hProcess count:27
+Startup complete
+QNX noname 8.0.0 2026/10/30-09:10:05EDT x86pc x86_64
+echo M2-BEGIN
+M2-BEGIN
+# echo M2-BEGIN
+M2-BEGIN
+# pidin arg
+     pid Arguments
+       1 procnto-smp-instr -mr -d 0777 -u 0777 
+   16387 slogger2 -U 21:21 
+   28676 pci-server --aspace-enable --config=/proc/boot/pci_server.cfg 
+   49157 devc-ser8250 -e 
+   57351 ksh ksh 
+   61446 fsevmgr 
+   65544 devb-eide cam user=20:20 blk cache=64M,auto=partition,vnode=2000,ncache=2000,commit=low 
+  131081 random -U 22:22 -s /data/var/random/rnd-seed 
+  143370 pipe -U 24:24 
+  155659 devc-pty -U 37:37 
+  159756 dumper -U 30:30 -d /data/var/dumper -M 1000 -D cores 
+  163853 io-sock -m phy -m pci -m usb -d vtnet_pci 
+  225297 dhcpcd: [manager] [ip4] [ip6] -bq -f /system/etc/dhcpcd/dhcpcd.conf -c /system/etc/dhcpcd/dhcpcd-run-hooks 
+  253966 qconn 
+  258063 mqueue 
+  282643 /system/bin/supervisord 
+  282644 io-usb-otg -d hcd-uhci -d hcd-ehci -d hcd-xhci 
+  294935 /system/bin/vitalsd 
+  311318 /system/bin/alarmd 
+  360450 /system/bin/displayd 
+  614416 pidin arg 
+# echo M2-A
+M2-A
+# /system/bin/vitalscat
+sample #58: HR 75 bpm, SpO2 98 %, Resp 12 /min, BP 121/79 mmHg
+# echo M2-B
+M2-B
+# cat /tmp/supervisord.log
+supervisord: up (prio 20)
+[t=   5.929] START   vitalsd pid=294935
+[t=   6.243] START   alarmd pid=311318
+[t=   6.553] START   displayd pid=360450
+# echo M2-C
+M2-C
+# /system/bin/inject reset
+inject: stats reset
+stats: raised=0 missed=0 active=0 last_us=0 worst_us=0
+# echo M2-ARST
+M2-ARST
+# /system/bin/inject spike
+inject: spike ON
+# echo M2-A1-SPK
+M2-A1-SPK
+# /system/bin/inject stats
+stats: raised=1 missed=0 active=1 last_us=69 worst_us=188
+# echo M2-A1-ST
+M2-A1-ST
+# /system/bin/inject clear
+inject: spike OFF
+# echo M2-A1-CLR
+M2-A1-CLR
+# /system/bin/inject spike
+inject: spike ON
+# echo M2-A2-SPK
+M2-A2-SPK
+# /system/bin/inject stats
+stats: raised=2 missed=0 active=1 last_us=119 worst_us=188
+# echo M2-A2-ST
+M2-A2-ST
+# /system/bin/inject clear
+inject: spike OFF
+# echo M2-A2-CLR
+M2-A2-CLR
+# /system/bin/inject spike
+inject: spike ON
+# echo M2-A3-SPK
+M2-A3-SPK
+# /system/bin/inject stats
+stats: raised=3 missed=0 active=1 last_us=128 worst_us=572
+# echo M2-A3-ST
+M2-A3-ST
+# /system/bin/inject clear
+inject: spike OFF
+# echo M2-A3-CLR
+M2-A3-CLR
+# /system/bin/inject spike
+inject: spike ON
+# echo M2-A4-SPK
+M2-A4-SPK
+# /system/bin/inject stats
+stats: raised=4 missed=0 active=1 last_us=72 worst_us=572
+# echo M2-A4-ST
+M2-A4-ST
+# /system/bin/inject clear
+inject: spike OFF
+# echo M2-A4-CLR
+M2-A4-CLR
+# /system/bin/inject spike
+inject: spike ON
+# echo M2-A5-SPK
+M2-A5-SPK
+# /system/bin/inject stats
+stats: raised=5 missed=0 active=1 last_us=81 worst_us=572
+# echo M2-A5-ST
+M2-A5-ST
+# /system/bin/inject clear
+inject: spike OFF
+# echo M2-A5-CLR
+M2-A5-CLR
+# /system/bin/inject stats
+stats: raised=5 missed=0 active=0 last_us=159 worst_us=572
+# echo M2-AF
+M2-AF
+# /system/bin/inject reset
+inject: stats reset
+stats: raised=0 missed=0 active=0 last_us=0 worst_us=0
+# echo M2-B1RST
+M2-B1RST
+# pidin arg | grep displayd
+  360450 /system/bin/displayd 
+  786450 grep displayd 
+# echo M2-B1PID
+M2-B1PID
+# kill -9 360450
+# echo M2-B1KILL
+M2-B1KILL
+# /system/bin/inject spike
+inject: spike ON
+# echo M2-B1SPK
+M2-B1SPK
+# /system/bin/inject stats
+stats: raised=1 missed=0 active=1 last_us=66 worst_us=213
+# echo M2-B1ST
+M2-B1ST
+# /system/bin/inject clear
+inject: spike OFF
+# echo M2-B1CLR
+M2-B1CLR
+# cat /tmp/supervisord.log
+supervisord: up (prio 20)
+[t=   5.929] START   vitalsd pid=294935
+[t=   6.243] START   alarmd pid=311318
+[t=   6.553] START   displayd pid=360450
+[t=  58.410] FAULT   displayd died (signal 9)
+[t=  58.622] RESTART displayd pid=815106
+# echo M2-B1LOG
+M2-B1LOG
+# /system/bin/inject reset
+inject: stats reset
+stats: raised=0 missed=0 active=0 last_us=0 worst_us=0
+# echo M2-B2RST
+M2-B2RST
+# pidin arg | grep displayd
+  815106 /system/bin/displayd 
+  847890 grep displayd 
+# echo M2-B2PID
+M2-B2PID
+# kill -9 815106
+# echo M2-B2KILL
+M2-B2KILL
+# /system/bin/inject spike
+inject: spike ON
+# echo M2-B2SPK
+M2-B2SPK
+# /system/bin/inject stats
+stats: raised=1 missed=0 active=1 last_us=110 worst_us=161
+# echo M2-B2ST
+M2-B2ST
+# /system/bin/inject clear
+inject: spike OFF
+# echo M2-B2CLR
+M2-B2CLR
+# cat /tmp/supervisord.log
+supervisord: up (prio 20)
+[t=   5.929] START   vitalsd pid=294935
+[t=   6.243] START   alarmd pid=311318
+[t=   6.553] START   displayd pid=360450
+[t=  58.410] FAULT   displayd died (signal 9)
+[t=  58.622] RESTART displayd pid=815106
+[t=  65.923] FAULT   displayd died (signal 9)
+[t=  66.204] RESTART displayd pid=876546
+# echo M2-B2LOG
+M2-B2LOG
+# /system/bin/inject reset
+inject: stats reset
+stats: raised=0 missed=0 active=0 last_us=0 worst_us=0
+# echo M2-B3RST
+M2-B3RST
+# pidin arg | grep displayd
+  876546 /system/bin/displayd 
+  909330 grep displayd 
+# echo M2-B3PID
+M2-B3PID
+# kill -9 876546
+# echo M2-B3KILL
+M2-B3KILL
+# /system/bin/inject spike
+inject: spike ON
+# echo M2-B3SPK
+M2-B3SPK
+# /system/bin/inject stats
+stats: raised=1 missed=0 active=1 last_us=89 worst_us=133
+# echo M2-B3ST
+M2-B3ST
+# /system/bin/inject clear
+inject: spike OFF
+# echo M2-B3CLR
+M2-B3CLR
+# cat /tmp/supervisord.log
+supervisord: up (prio 20)
+[t=   5.929] START   vitalsd pid=294935
+[t=   6.243] START   alarmd pid=311318
+[t=   6.553] START   displayd pid=360450
+[t=  58.410] FAULT   displayd died (signal 9)
+[t=  58.622] RESTART displayd pid=815106
+[t=  65.923] FAULT   displayd died (signal 9)
+[t=  66.204] RESTART displayd pid=876546
+[t=  74.410] FAULT   displayd died (signal 9)
+[t=  74.622] RESTART displayd pid=937986
+# echo M2-B3LOG
+M2-B3LOG
+# pidin arg | grep displayd
+  937986 /system/bin/displayd 
+  962578 grep displayd 
+# echo M2-C0
+M2-C0
+# /system/bin/inject reset
+inject: stats reset
+stats: raised=0 missed=0 active=0 last_us=0 worst_us=0
+# echo M2-CRST
+M2-CRST
+# /system/bin/inject spike
+inject: spike ON
+# echo M2-C1-SPK
+M2-C1-SPK
+# /system/bin/inject stats
+stats: raised=1 missed=0 active=1 last_us=62 worst_us=171
+# echo M2-C1-ST
+M2-C1-ST
+# /system/bin/inject clear
+inject: spike OFF
+# echo M2-C1-CLR
+M2-C1-CLR
+# /system/bin/inject spike
+inject: spike ON
+# echo M2-C2-SPK
+M2-C2-SPK
+# /system/bin/inject stats
+stats: raised=2 missed=0 active=1 last_us=126 worst_us=171
+# echo M2-C2-ST
+M2-C2-ST
+# /system/bin/inject clear
+inject: spike OFF
+# echo M2-C2-CLR
+M2-C2-CLR
+# /system/bin/inject spike
+inject: spike ON
+# echo M2-C3-SPK
+M2-C3-SPK
+# /system/bin/inject stats
+stats: raised=3 missed=0 active=1 last_us=127 worst_us=171
+# echo M2-C3-ST
+M2-C3-ST
+# /system/bin/inject clear
+inject: spike OFF
+# echo M2-C3-CLR
+M2-C3-CLR
+# /system/bin/inject spike
+inject: spike ON
+# echo M2-C4-SPK
+M2-C4-SPK
+# /system/bin/inject stats
+stats: raised=4 missed=0 active=1 last_us=60 worst_us=269
+# echo M2-C4-ST
+M2-C4-ST
+# /system/bin/inject clear
+inject: spike OFF
+# echo M2-C4-CLR
+M2-C4-CLR
+# /system/bin/inject spike
+inject: spike ON
+# echo M2-C5-SPK
+M2-C5-SPK
+# /system/bin/inject stats
+stats: raised=5 missed=0 active=1 last_us=118 worst_us=283
+# echo M2-C5-ST
+M2-C5-ST
+# /system/bin/inject clear
+inject: spike OFF
+# echo M2-C5-CLR
+M2-C5-CLR
+# /system/bin/inject stats
+stats: raised=5 missed=0 active=0 last_us=117 worst_us=283
+# echo M2-CF
+M2-CF
+# echo M2-SUMMARY A_worst_us=572 B_worst_us=213 C_worst_us=283
+M2-SUMMARY A_worst_us=572 B_worst_us=213 C_worst_us=283
+# echo M2-SUMMARY-LINE
+M2-SUMMARY-LINE
+# echo M2TEST-END
+M2TEST-END
+
+
+===== M2 HARNESS SUMMARY (appended by run_m2.py) =====
+Three-way worst-case alarm latency, measured in the guest
+(ClockCycles end-to-end, vitalsd stamp -> alarmd evaluation;
+QEMU TCG emulation, 2 vCPU / 2 GB, deadline 50 ms):
+  A baseline       worst = 572 us (0.572 ms), raised = 5, missed = 0
+  B display killed worst = 213 us (0.213 ms), raised = 3, missed = 0 (3 kill+spike reps)
+  C after restart  worst = 283 us (0.283 ms), raised = 5, missed = 0
+=======================================================
